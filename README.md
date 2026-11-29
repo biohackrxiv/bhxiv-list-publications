@@ -57,6 +57,7 @@ reads it — but the keys are not private names: each one resolves, through
 | `description` | `dcterms:description` | the note explaining a withdrawal |
 | `pdfSha256` | `bhxiv:pdfSha256` | binds the acceptance to the exact deposited bytes |
 | `isVersionOf` | `dcterms:isVersionOf` | the concept DOI: which paper this is a version of |
+| `source` | `dcterms:source` | the repository the paper was built from: the only part of the submission's identity that would otherwise exist nowhere but in the service's database |
 
 The vocabulary is Dublin Core Terms, with schema.org only for the type and four terms
 of our own, declared in `ledger-context.jsonld` — which is also copied here, because a

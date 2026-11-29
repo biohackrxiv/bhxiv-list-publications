@@ -19,6 +19,10 @@
       "@type": "@vocab"
     },
     "description": "dcterms:description",
+    "source": {
+      "@id": "dcterms:source",
+      "@type": "@id"
+    },
     "dateAccepted": {
       "@id": "dcterms:dateAccepted",
       "@type": "xsd:dateTime"

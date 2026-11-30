@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/dfwm9_v1",
+  "identifier": "10.37044/osf.io/dfwm9_v1",
+  "title": "4th BioHackathon Germany report: Exploring Gamification Strategies to Enhance Bioinformatics Training",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-08-10T00:00:00+00:00",
+  "pdfSha256": "9251f73c9ab5b4756dc22b2a5845eb75c8ee39de17b528921d6763ebd2e1bfe1",
+  "source": "https://github.com/mpc-bioinformatics/biohackGermany25_gamification",
+  "event": "BH25DE"
+}

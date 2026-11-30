@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8qdse",
+  "identifier": "10.37044/osf.io/8qdse",
+  "title": "Data validation and schema interoperability",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-04-07T00:00:00+00:00",
+  "pdfSha256": "d7b8ed5f773a73f6cb6668fc0b8b78dc0386b42adcfe6f333f58c4eab31fb436",
+  "event": "Japan2019"
+}

@@ -31,12 +31,13 @@
       "@id": "bhxiv:dateWithdrawn",
       "@type": "xsd:dateTime"
     },
-    "event": {
+    "ledgerEvent": {
       "@id": "bhxiv:ledgerEvent",
       "@type": "@vocab"
     },
     "accepted": "bhxiv:Accepted",
     "withdrawn": "bhxiv:Withdrawn",
+    "event": "bhxiv:event",
     "pdfSha256": "bhxiv:pdfSha256",
     "Text": "dcmitype:Text"
   }

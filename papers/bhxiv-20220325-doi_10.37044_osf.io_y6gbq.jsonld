@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/y6gbq",
+  "identifier": "10.37044/osf.io/y6gbq",
+  "title": "Bioschemas data harvesting project report",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-03-25T00:00:00+00:00",
+  "pdfSha256": "abf0bddb027ee94225329caa0b3f05d33a740fc9da4a829d2fb5f0d5d83e29f0",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2021/tree/main/projects/29/data-harvesting",
+  "event": "BH21EU"
+}

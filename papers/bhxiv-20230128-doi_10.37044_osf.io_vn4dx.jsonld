@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/vn4dx",
+  "identifier": "10.37044/osf.io/vn4dx",
+  "title": "BioHackEU22 Report for Project 16: Make your own or favourite software available on your cluster with EasyBuild/EESSI",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-01-28T00:00:00+00:00",
+  "pdfSha256": "76717a6ad926afeb44717185b34cc162d5aadf97984493fc2564d840f841a689",
+  "source": "https://github.com/smoretti/biohackrxiv-publication-template",
+  "event": "BH22EU"
+}

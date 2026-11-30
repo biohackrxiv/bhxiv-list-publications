@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/kxqb7_v1",
+  "identifier": "10.37044/osf.io/kxqb7_v1",
+  "title": "ZebraSeek integrates complementary facial and clinical evidence for rare disease prioritization",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-10-16T00:00:00+00:00",
+  "pdfSha256": "08c5b1e579cf7a150e0c02fafb03c2f7fb5088a4a36d6b10bfd566667e7646f9",
+  "source": "https://github.com/708san/biohackathon-2026-zebraseek-paper",
+  "event": "BH26JP"
+}

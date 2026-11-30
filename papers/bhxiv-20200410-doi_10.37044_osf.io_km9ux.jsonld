@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/km9ux",
+  "identifier": "10.37044/osf.io/km9ux",
+  "title": "Logic Programming for the Biomedical Sciences",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-04-10T00:00:00+00:00",
+  "pdfSha256": "69da2db929cf108952c496b1ab0f344081ed1e53522eb2560652119adbc39fa8",
+  "event": "C19BH20"
+}

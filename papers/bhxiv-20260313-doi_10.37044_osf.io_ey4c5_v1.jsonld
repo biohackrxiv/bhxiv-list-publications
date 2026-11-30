@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ey4c5_v1",
+  "identifier": "10.37044/osf.io/ey4c5_v1",
+  "title": "Tools to develop constraint-based models in R: adapting existing toolboxes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-03-13T00:00:00+00:00",
+  "pdfSha256": "0b5733f2575d8e3dcb558618aa5b0460c03b7c6f984bd577951ea19232026adc",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2025/blob/main/26.md",
+  "event": "BioHackEU25"
+}

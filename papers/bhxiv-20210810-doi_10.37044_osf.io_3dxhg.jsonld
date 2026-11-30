@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/3dxhg",
+  "identifier": "10.37044/osf.io/3dxhg",
+  "title": "Measuring outcomes and impact from the BioHackathon Europe",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-08-10T00:00:00+00:00",
+  "pdfSha256": "d5617b5f7122497132dd0c772dfaa0e23656ad4edd39f3adae9d4049345a2a43",
+  "source": "https://github.com/zbmed-semtec/BioHackOutcomes",
+  "event": "BH20EU"
+}

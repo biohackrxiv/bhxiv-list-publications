@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8kuzr",
+  "identifier": "10.37044/osf.io/8kuzr",
+  "title": "BioHackJP 2023 Report R1: Mapping human genome variations to their mouse counterparts for identifying disease model mouse strains",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-20T00:00:00+00:00",
+  "pdfSha256": "1c7f2fb922763c5fa3c913b92975856f9aee33f19c8840b3f92f8442be83a81e",
+  "source": "https://github.com/biohackathon-japan/bh23-map-hs-var-mm",
+  "event": "BH23JP"
+}

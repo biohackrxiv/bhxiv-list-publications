@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/un6cd_v1",
+  "identifier": "10.37044/osf.io/un6cd_v1",
+  "title": "BH25DE report: On the path to machine-actionable training materials",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-01-26T00:00:00+00:00",
+  "pdfSha256": "8b12976bf29e4257c3182808ffe1709deefcae6636d8fd92c02f0ec40192f40a",
+  "source": "https://github.com/PhilReedData/bhde-training-schema-report",
+  "event": "BH25DE"
+}

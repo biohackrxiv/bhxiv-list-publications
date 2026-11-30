@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/dsz3y",
+  "identifier": "10.37044/osf.io/dsz3y",
+  "title": "Onboarding suite for Federated EGA nodes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-04-06T00:00:00+00:00",
+  "pdfSha256": "204fa02e19ca001ed7333aa62846ab47f6c4f6022ae38ca4ec997dbd79c2aaf2",
+  "source": "https://github.com/neicnordic/sda-dashboard/tree/feature/biohackrxiv-papers/biohackrxiv-paper-2022/paper-20",
+  "event": "BH22EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7y2jh",
+  "identifier": "10.37044/osf.io/7y2jh",
+  "title": "BioHackEU23 report: Enabling continuous RDM using Annotated Research Contexts with RO-Crate profiles for ISA",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-03T00:00:00+00:00",
+  "pdfSha256": "442338f91315112d9bc4f8fc63875d15f69d80dcac5df5bc977035b06c04fdfc",
+  "source": "https://github.com/sebeier/bhe23_project14",
+  "event": "BH23EU"
+}

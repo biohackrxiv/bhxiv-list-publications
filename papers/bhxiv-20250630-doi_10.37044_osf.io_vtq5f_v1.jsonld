@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/vtq5f_v1",
+  "identifier": "10.37044/osf.io/vtq5f_v1",
+  "title": "Oncomatch- Optimizing Oncology Combination Therapy Prediction",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-06-30T00:00:00+00:00",
+  "pdfSha256": "ec5e7d3f680a06d1082262f865cc72e5d4e79f2214df4ea0ebddc6a51f1515be",
+  "source": "https://github.com/shelby-kroeger/biohackrxiv-paper",
+  "event": "BITWH25"
+}

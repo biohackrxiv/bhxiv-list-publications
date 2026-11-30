@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/2z6nu",
+  "identifier": "10.37044/osf.io/2z6nu",
+  "title": "Executing workflows in the cloud with WESkit",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-02-21T00:00:00+00:00",
+  "pdfSha256": "d1d526adcf2a4d06ee23770f83eed015b06da54af440a0bf2042e8f59d5ccf16",
+  "source": "https://gitlab.com/one-touch-pipeline/weskit/biohackeu2021-report",
+  "event": "BH21EU"
+}

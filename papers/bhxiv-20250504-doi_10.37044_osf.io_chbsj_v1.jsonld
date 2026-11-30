@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/chbsj_v1",
+  "identifier": "10.37044/osf.io/chbsj_v1",
+  "title": "Reusable RDM Planning Environments for Trainings and Workshops: A BioHackathon Europe 2024 Report",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-05-04T00:00:00+00:00",
+  "pdfSha256": "e9f6f1b238b6d2424936b677827bb19f025e9bf9e83c1eaf6abc666de75d9acf",
+  "source": "https://github.com/ds-wizard/bh2024-report",
+  "event": "BH24EU"
+}

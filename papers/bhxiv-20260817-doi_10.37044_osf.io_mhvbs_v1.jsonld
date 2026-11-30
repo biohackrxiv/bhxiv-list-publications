@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/mhvbs_v1",
+  "identifier": "10.37044/osf.io/mhvbs_v1",
+  "title": "BioHackSWAT4HCLS25 report: Towards an interactive mapping experience for data owners",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-08-17T00:00:00+00:00",
+  "pdfSha256": "eb226f24b4a1ef3f4a1737ad888e476b17e5a656937f97b28032054e2eecac5f",
+  "source": "https://github.com/KarolisCremers/swatbh25-interactive-experience-for-data-owners",
+  "event": "SWAT4HCLS25"
+}

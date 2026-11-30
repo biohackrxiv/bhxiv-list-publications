@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/qxpn8",
+  "identifier": "10.37044/osf.io/qxpn8",
+  "title": "Expanding data on cultivation media and microbial traits",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-09-05T00:00:00+00:00",
+  "pdfSha256": "4a62e686598a173061bfd2a2c98ac431d2be90b815e9ee5f358bbb5e111c4635",
+  "source": "https://github.com/biohackathon-japan/bh24-cultivation-media-and-phenotypic-traits",
+  "event": "BH24JP"
+}

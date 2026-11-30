@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/4f763_v1",
+  "identifier": "10.37044/osf.io/4f763_v1",
+  "title": "on2vec: Ontology Embeddings with Graph Neural Networks and Sentence Transformers",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-10-21T00:00:00+00:00",
+  "pdfSha256": "1dbace32c06b911ce0907245ddb6bed6ce3f746d60c4ba1fe4be7be43894c417",
+  "source": "https://github.com/biohackathon-japan/BH25-on2vec",
+  "event": "BH25JP"
+}

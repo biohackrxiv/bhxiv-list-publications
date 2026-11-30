@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/p8n2t",
+  "identifier": "10.37044/osf.io/p8n2t",
+  "title": "BioHackathon Europe 2022 Paper for Project 3: Bioinforming",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-06-15T00:00:00+00:00",
+  "pdfSha256": "071757bb414d01fbaa21b6ba322f59f4e21df03ca6e8c2fd05d3a57b3a09284d",
+  "source": "https://github.com/bioinform-org/biohackeu22-bioinforming-paper",
+  "event": "BH22EU"
+}

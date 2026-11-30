@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/zf2qj_v1",
+  "identifier": "10.37044/osf.io/zf2qj_v1",
+  "title": "INTOXICOM Workshop Report: Systems Biology Models for Toxicology",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-05-20T00:00:00+00:00",
+  "pdfSha256": "2a7ddb56520b136991af6fe45f1db71fcdc79cd392d7681b61fac7fae804c410",
+  "source": "https://github.com/TGX-UM/INTOXICOM_Workshop_5",
+  "event": "INTOXICOM"
+}

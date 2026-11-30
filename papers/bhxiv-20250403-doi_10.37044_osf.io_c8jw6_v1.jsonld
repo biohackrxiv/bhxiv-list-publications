@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/c8jw6_v1",
+  "identifier": "10.37044/osf.io/c8jw6_v1",
+  "title": "Persistence, metadata collection and re-architecture of BioHackrXiv",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-04-03T00:00:00+00:00",
+  "pdfSha256": "8736dc686c9a3fcbe4e3710df87cc026788a2e84b8523cbaf908314157fda351",
+  "source": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+  "event": "BH23EU"
+}

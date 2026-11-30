@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8qeh5_v1",
+  "identifier": "10.37044/osf.io/8qeh5_v1",
+  "title": "MCP server tools with RDF shapes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-12-16T00:00:00+00:00",
+  "pdfSha256": "3363eb95ae53f094d139d3cad34418250a020de655b4fe1c4fa0060f86a548fc",
+  "source": "https://github.com/biohackathon-japan/BH25-MCP-server-shapes",
+  "event": "BH25JP"
+}

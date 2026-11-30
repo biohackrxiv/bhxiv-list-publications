@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/spf3q",
+  "identifier": "10.37044/osf.io/spf3q",
+  "title": "Efforts to analyze pathways in non-model organisms",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-10-26T00:00:00+00:00",
+  "pdfSha256": "0b8ca5b1b8284b90086258aae570cdf432578785db2825c6fd293dad30678107",
+  "source": "https://github.com/bonohu/BH23.9report",
+  "event": "BH23JP"
+}

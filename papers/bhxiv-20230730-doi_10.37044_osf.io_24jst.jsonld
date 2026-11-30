@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/24jst",
+  "identifier": "10.37044/osf.io/24jst",
+  "title": "BioHackEU22 Report: Enhancing Research Data Management in Galaxy and Data Stewardship Wizard by utilising RO-Crates",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-30T00:00:00+00:00",
+  "pdfSha256": "8a879da3fd0b67de0b09c595cb9395ed14c2527b094391308c175878cff10c1e",
+  "source": "https://github.com/ResearchObject/bh2022-ro-crate-galaxy-dsw",
+  "event": "BH22EU"
+}

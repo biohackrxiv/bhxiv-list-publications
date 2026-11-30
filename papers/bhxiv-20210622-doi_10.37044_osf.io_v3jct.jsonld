@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/v3jct",
+  "identifier": "10.37044/osf.io/v3jct",
+  "title": "Exploiting Bioschemas Markup to Populate IDPcentral",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-06-22T00:00:00+00:00",
+  "pdfSha256": "2d1244ca59a5bf7eba7f01a22e8698d8b981518e723ce821457b89fa4dc95944",
+  "event": "BH20EU"
+}

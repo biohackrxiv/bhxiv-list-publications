@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/k4rh6",
+  "identifier": "10.37044/osf.io/k4rh6",
+  "title": "The fourth annual Carnegie Mellon Libraries hackathon for biomedical data management, knowledge graphs, and deep learning",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-11-28T00:00:00+00:00",
+  "pdfSha256": "39967c7532098fcf2cf4d71bf8061a77773d8bdf56c0c643f58d63d852510166",
+  "source": "https://github.com/collaborativebioinformatics/DMDL_manuscript",
+  "event": "CMUDNA"
+}

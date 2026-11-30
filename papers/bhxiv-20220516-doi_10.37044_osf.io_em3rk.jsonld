@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/em3rk",
+  "identifier": "10.37044/osf.io/em3rk",
+  "title": "An iNaturalist-Pl@ntNet-workflow to identify plant-pollinator interactions \u2013 a case study of Isodontia mexicana",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-05-16T00:00:00+00:00",
+  "pdfSha256": "254fff443bf96bf308d064ab3fdeabb033ae35a973ea1a545ef58d5ebb7e7bda",
+  "source": "https://github.com/npernat/interactions",
+  "event": "AlienCSI"
+}

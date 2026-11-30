@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/wd3bu",
+  "identifier": "10.37044/osf.io/wd3bu",
+  "title": "GEM: Genome Editing Meta-database",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-09-27T00:00:00+00:00",
+  "pdfSha256": "f12ba496d315fd5be4e25f814c2da96cd82cdc375f43a7ba9c29c31762fa4583",
+  "source": "https://github.com/szktkyk/BH22report",
+  "event": "BH22JP"
+}

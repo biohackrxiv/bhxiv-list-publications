@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/qvftj",
+  "identifier": "10.37044/osf.io/qvftj",
+  "title": "Metadata handling for BioHackathon publications through BioHackrXiv",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-02-22T00:00:00+00:00",
+  "pdfSha256": "0a0f7a1f42e7583eb13522e95d14c831cef6872d52360c65be570adede71056b",
+  "source": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+  "event": "BH23EU"
+}

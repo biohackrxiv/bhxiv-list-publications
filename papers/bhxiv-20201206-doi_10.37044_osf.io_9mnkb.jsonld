@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9mnkb",
+  "identifier": "10.37044/osf.io/9mnkb",
+  "title": "Progress on Data Stewardship Wizard during BioHackathon Europe 2020",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-12-06T00:00:00+00:00",
+  "pdfSha256": "a3c603208cb41771394936ecac7ea12ed47f58e9ac46f5ef8ff5b6f128a8b1cd",
+  "event": "BH20EU"
+}

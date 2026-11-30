@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/un2rw",
+  "identifier": "10.37044/osf.io/un2rw",
+  "title": "INTOXICOM Workshop Report: FAIRification of Toxicological Research Output: Leveraging ELIXIR Resources",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-11-05T00:00:00+00:00",
+  "pdfSha256": "170af88a25cc5452f711a330cb1a6cc00ba7906b05f82ba3d1e9730f90cb84a5",
+  "source": "https://github.com/BiGCAT-UM/INTOXICOM_Workshop_1",
+  "event": "INTOXICOM"
+}

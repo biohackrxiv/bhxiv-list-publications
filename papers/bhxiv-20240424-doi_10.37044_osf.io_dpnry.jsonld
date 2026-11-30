@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/dpnry",
+  "identifier": "10.37044/osf.io/dpnry",
+  "title": "SPARQL services for InterMine databases",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-24T00:00:00+00:00",
+  "pdfSha256": "9557b5e7cb424a49175a59acea47e9b6065334db93d9c5de42fc610d4695b7ad",
+  "source": "https://github.com/deepakunni3/bh23-intermine2sparql",
+  "event": "BH23JP"
+}

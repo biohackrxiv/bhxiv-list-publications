@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/n6tcz",
+  "identifier": "10.37044/osf.io/n6tcz",
+  "title": "The COVID-19 epidemiology and monitoring ontology",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-08-11T00:00:00+00:00",
+  "pdfSha256": "2d03f2907bcd0c38c097e2f4769cfcffc0d2a55b474cdb83efc3772ba60ee65a",
+  "source": "https://github.com/ljgarcia/bhx-temp-template",
+  "event": "C19BH20"
+}

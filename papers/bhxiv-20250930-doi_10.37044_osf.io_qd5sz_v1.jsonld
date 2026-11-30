@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/qd5sz_v1",
+  "identifier": "10.37044/osf.io/qd5sz_v1",
+  "title": "DBCLS BioHackathon 2025 report: Creation and Publication Analytical Workflow of Creators' Interests",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-09-30T00:00:00+00:00",
+  "pdfSha256": "837d2bd5d5ad67bf805cea88060b7dbe3dbb8dc550681f122fe3047116e0f352",
+  "source": "https://github.com/biohackathon-japan/BH25-Analysis-Workflow-Creators",
+  "event": "BH25JP justdoi:10.1038/s41597-025-05652-y justdoi:10.1145/3676288.3676300 justdoi:10.1038/s41586-025-09290-7"
+}

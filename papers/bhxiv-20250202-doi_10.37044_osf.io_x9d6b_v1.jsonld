@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/x9d6b_v1",
+  "identifier": "10.37044/osf.io/x9d6b_v1",
+  "title": "BioHackEU24 report: Creating user benefit from ARC-ISA RO-Crate machine-actionability & Increasing FAIRness of digital agrosystem resources by extending Bioschemas",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-02-02T00:00:00+00:00",
+  "pdfSha256": "2f11a0b91644c12a858eb5c8db9fc510efd36e5d560cb76b1d4fee39d0484e5b",
+  "source": "https://github.com/sebeier/sebeier-bhe24-19_arc-isa-ro-crate-machine-actionability",
+  "event": "BH24EU"
+}

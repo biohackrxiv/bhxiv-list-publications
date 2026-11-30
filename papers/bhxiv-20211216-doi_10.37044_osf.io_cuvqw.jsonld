@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/cuvqw",
+  "identifier": "10.37044/osf.io/cuvqw",
+  "title": "DS Wizard Meets DAISY: A Romance Solving Data Protection Requirements in Data Management Planning",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-12-16T00:00:00+00:00",
+  "pdfSha256": "afc129cba9991ff563c9803e00402d8ee550c451200c25ff93db81d8ea9a6ce2",
+  "source": "https://github.com/ds-wizard/bh2021-report",
+  "event": "BH21EU"
+}

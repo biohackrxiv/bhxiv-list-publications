@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gbt8p",
+  "identifier": "10.37044/osf.io/gbt8p",
+  "title": "Rapid metagenomic workflow using annotated 16S RNA dataset",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-09-30T00:00:00+00:00",
+  "pdfSha256": "384aa6d12bc6f365d21317e070a9e39a8d8accebc28ace632d05de776f1f2d59",
+  "event": "BH21JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/su8kx_v1",
+  "identifier": "10.37044/osf.io/su8kx_v1",
+  "title": "DBCLS BioHackathon 2026 report: Variant representation in RDF for precision medicine",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-18T00:00:00+00:00",
+  "pdfSha256": "9fe2f39350c61efc002a948a2848a85f95db4fe241d659350529f5d54d08b175",
+  "source": "https://github.com/biohackathon-japan/BH26-variants-clintrials",
+  "event": "BH26JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/rtgk9",
+  "identifier": "10.37044/osf.io/rtgk9",
+  "title": "Exploring the landscape of the genomic wastewater surveillance ecosystem: a roadmap towards standardization",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-11-03T00:00:00+00:00",
+  "pdfSha256": "2420f60d1693106642257045891a616b65125ea8fcd3baed7ba5906f39c71099",
+  "source": "https://github.com/fpsom/BH2022-Wastewater-Report",
+  "event": "BH22EU"
+}

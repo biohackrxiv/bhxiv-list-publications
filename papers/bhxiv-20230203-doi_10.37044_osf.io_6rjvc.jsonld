@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/6rjvc",
+  "identifier": "10.37044/osf.io/6rjvc",
+  "title": "CiTO support for BioHackrXiv",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-02-03T00:00:00+00:00",
+  "pdfSha256": "b9ca80137100015ba0595e57ad9dffb322fdf676a3eb78f4dab30f462c6e4976",
+  "source": "https://github.com/egonw/tmp",
+  "event": "BH21EU"
+}

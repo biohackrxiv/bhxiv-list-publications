@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/5j7cm",
+  "identifier": "10.37044/osf.io/5j7cm",
+  "title": "SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-06-29T00:00:00+00:00",
+  "pdfSha256": "4ec39ba848e1aa12fb1588eda1cd8302d5a151eaeceea664aefb26acbeb2da64",
+  "event": "BGDC"
+}

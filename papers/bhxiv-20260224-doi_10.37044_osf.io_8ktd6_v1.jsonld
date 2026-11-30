@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8ktd6_v1",
+  "identifier": "10.37044/osf.io/8ktd6_v1",
+  "title": "Bidirectional bridge: GitHub  \u21c4  bio.tools",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-02-24T00:00:00+00:00",
+  "pdfSha256": "94fa2003f01a25c9361ceda3867350e40e1581f48fd3286de86f630e56864b27",
+  "source": "https://github.com/bio-tools/biohackathon2025-paper",
+  "event": "BioHackEU25"
+}

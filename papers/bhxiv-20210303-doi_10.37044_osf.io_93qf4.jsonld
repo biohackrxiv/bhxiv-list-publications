@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/93qf4",
+  "identifier": "10.37044/osf.io/93qf4",
+  "title": "Connecting molecular sequences to their voucher specimens",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-03-03T00:00:00+00:00",
+  "pdfSha256": "483fe715a1249a450ff4e8302f70fb82b5d3e6958f683c466e4851d67840c5fc",
+  "event": "BH20EU"
+}

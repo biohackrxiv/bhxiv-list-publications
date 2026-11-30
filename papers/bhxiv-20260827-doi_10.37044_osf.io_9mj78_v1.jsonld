@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9mj78_v1",
+  "identifier": "10.37044/osf.io/9mj78_v1",
+  "title": "Enhancing e!DAL-PGP: A Modern Data Submission Platform for Plant Science Research Data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-08-27T00:00:00+00:00",
+  "pdfSha256": "178ec6980fd5c115a8e8d2f9e3679f69f97cd44376f0ab1621be7c26b9645c68",
+  "source": "https://github.com/sebeier/bhg25_edal_web",
+  "event": "BH25DE"
+}

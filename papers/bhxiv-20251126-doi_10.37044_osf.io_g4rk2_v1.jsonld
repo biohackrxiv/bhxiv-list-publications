@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/g4rk2_v1",
+  "identifier": "10.37044/osf.io/g4rk2_v1",
+  "title": "A Blueprint for Open Science: How Transatlantic Teams Built and Deployed Knowledge Graphs to Enable Biological (AI) Models",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-11-26T00:00:00+00:00",
+  "pdfSha256": "bcd709e6586038d409dd18bc50d338c5a0384e8bebef958d5bf5fea273db25dd",
+  "source": "https://github.com/mppeyton/NVIDIA_AWS_ODP_Hackathon_Manuscript",
+  "event": "KGhack25"
+}

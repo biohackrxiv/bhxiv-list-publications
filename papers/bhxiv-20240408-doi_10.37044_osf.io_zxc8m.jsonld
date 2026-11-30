@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/zxc8m",
+  "identifier": "10.37044/osf.io/zxc8m",
+  "title": "Synergising ELIXIR resources for training in systems biology",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-08T00:00:00+00:00",
+  "pdfSha256": "e1fe04c4c7debb91e5901d652d4f148038801b1740a9c0b06055bdbd191b5b95",
+  "source": "https://github.com/rioualen/BioHackEU23_preprint",
+  "event": "BH23EU"
+}

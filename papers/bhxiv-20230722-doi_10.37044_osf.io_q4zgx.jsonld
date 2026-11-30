@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/q4zgx",
+  "identifier": "10.37044/osf.io/q4zgx",
+  "title": "Infrastructure for synthetic health data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-22T00:00:00+00:00",
+  "pdfSha256": "e7a4b0691c90693cc80dcc0cd2e54de49e4c3ef253e3e4a7fc90c286a0c07030",
+  "source": "https://github.com/LBolzani/synthetic-health-data-generator",
+  "event": "BH22EU"
+}

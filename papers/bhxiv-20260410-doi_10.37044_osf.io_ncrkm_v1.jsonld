@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ncrkm_v1",
+  "identifier": "10.37044/osf.io/ncrkm_v1",
+  "title": "Minimal information standardization of phenomic experimental data in animals",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-04-10T00:00:00+00:00",
+  "pdfSha256": "6279ebeff7c2b496ab586875ef3b90c9a90df97026d0e4c604a86771688a15f4",
+  "source": "https://github.com/feserm/biohack-eu-25",
+  "event": "BioHackEU25"
+}

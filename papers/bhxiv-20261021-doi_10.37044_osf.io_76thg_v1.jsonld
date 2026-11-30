@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/76thg_v1",
+  "identifier": "10.37044/osf.io/76thg_v1",
+  "title": "DBCLS BioHackathon 2026 report: Mass spectrometry data analysis workflow and visualization towards trans-omics research",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-10-21T00:00:00+00:00",
+  "pdfSha256": "09ca41c73cd9462b339669120236bf79608af21c75a301219426bed8819ecba5",
+  "source": "https://github.com/biohackathon-japan/BH26-MS-data",
+  "event": "BH26JP"
+}

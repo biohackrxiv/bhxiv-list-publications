@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ep3xh",
+  "identifier": "10.37044/osf.io/ep3xh",
+  "title": "Mapping OHDSI OMOP Common Data Model and GA4GH Phenopackets for COVID-19 disease epidemics and analytics",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-11-26T00:00:00+00:00",
+  "pdfSha256": "26cb233bbfec4dad24a1939b7104504f1ef2e9d9167162fd3fae3128588caadb",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2021/tree/main/projects/36/bhxiv",
+  "event": "BH21EU"
+}

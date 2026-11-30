@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/pzmue_v1",
+  "identifier": "10.37044/osf.io/pzmue_v1",
+  "title": "Secure Processing Environments as a Service in the de.NBI Cloud",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-03-11T00:00:00+00:00",
+  "pdfSha256": "eb5f8ecca3eb060fa499d580e92542750cefecd9e76b4caa82d9fd0733cf93f7",
+  "source": "https://github.com/deNBI/2024_BioHackathon_DE_SPE",
+  "event": "BH24DE"
+}

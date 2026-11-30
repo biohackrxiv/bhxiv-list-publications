@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/cu2s9",
+  "identifier": "10.37044/osf.io/cu2s9",
+  "title": "Characterization of Potential Drug Treatments for COVID-19 using Twitter",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-06-03T00:00:00+00:00",
+  "pdfSha256": "c65e8cf8840c331a1aa9db24748376c117f4203cd980b9a74204cf5165f9b164",
+  "event": "C19BH20"
+}

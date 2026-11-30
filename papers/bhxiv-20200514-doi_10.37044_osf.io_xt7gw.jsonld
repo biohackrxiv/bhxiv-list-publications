@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xt7gw",
+  "identifier": "10.37044/osf.io/xt7gw",
+  "title": "Determining a novel feature-space for SARS-CoV-2 sequence data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-05-14T00:00:00+00:00",
+  "pdfSha256": "1f4555ebff63263cd2f81f5902a5c811d7c04244028bced86e1562c0d5402f4e",
+  "event": "C19BH20"
+}

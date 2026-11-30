@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7s6da_v1",
+  "identifier": "10.37044/osf.io/7s6da_v1",
+  "title": "DBCLS BioHackathon 2025 report on the WikiBlitz",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-10-24T00:00:00+00:00",
+  "pdfSha256": "593a777875da41438caacd5e0fedd5fdc97ff1678db3bb29dcb60844406c3ea5",
+  "source": "https://github.com/biohackathon-japan/BH25-wikiblitz",
+  "event": "BH25JP justdoi:10.1093/biosci/biaf104 cito:usesMethodIn:10.37044/osf.io/5ue2s_v1"
+}

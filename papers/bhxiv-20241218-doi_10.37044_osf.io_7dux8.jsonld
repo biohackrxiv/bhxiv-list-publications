@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7dux8",
+  "identifier": "10.37044/osf.io/7dux8",
+  "title": "On the value of data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-18T00:00:00+00:00",
+  "pdfSha256": "0501fa72af53360f8936e0a575372d89300cee6e01ca689624079ae4d9a699c3",
+  "source": "https://github.com/sgtp/bh24-data-quality",
+  "event": "BH24JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xza73_v1",
+  "identifier": "10.37044/osf.io/xza73_v1",
+  "title": "Leveraging RDF and CURIE metadata resolution with identifiers.org",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-06-02T00:00:00+00:00",
+  "pdfSha256": "07fb855ad3ff9526ea038ee0d78b1d0aa4ab4d9142b8983d32714deeaef6ccee",
+  "source": "https://github.com/identifiers-org/biohackrxiv2025",
+  "event": "BH24EU"
+}

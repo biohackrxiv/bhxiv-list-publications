@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/dqm3j_v1",
+  "identifier": "10.37044/osf.io/dqm3j_v1",
+  "title": "Building InterMine databases from RDF Portal",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-18T00:00:00+00:00",
+  "pdfSha256": "e511d4a8042ad118a9f35b0c91fffa963b08089cfdd5564555462a180f6f6fbf",
+  "source": "https://github.com/ryneches/rdfc2im-report",
+  "event": "BH26JP"
+}

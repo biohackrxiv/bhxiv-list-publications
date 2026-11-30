@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/p87z6_v1",
+  "identifier": "10.37044/osf.io/p87z6_v1",
+  "title": "DBCLS BioHackathon 2026 report: Open, Reproducible Extraction of Data-Entity References from the Biomedical Literature \u2013 with Entry-Level Resolution via Identifiers.org / TogoID",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-20T00:00:00+00:00",
+  "pdfSha256": "12da8fe81adb1dbfc709eed053e47c7fd1a64acd12ade1552c9b71d9bbb2872d",
+  "source": "https://github.com/biohackathon-japan/BH26-database-identifiers",
+  "event": "BH26JP"
+}

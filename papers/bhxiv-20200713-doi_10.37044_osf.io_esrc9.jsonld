@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/esrc9",
+  "identifier": "10.37044/osf.io/esrc9",
+  "title": "TogoEx: the integration of gene expression data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-07-13T00:00:00+00:00",
+  "pdfSha256": "40760226a6160fcf391dcb8b8df42dcdf726aa00826fb8ff00fb2f0afa38266f",
+  "event": "BH19EU"
+}

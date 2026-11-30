@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/x5v6b_v1",
+  "identifier": "10.37044/osf.io/x5v6b_v1",
+  "title": "Improving package annotation in metabolomics and proteomics via robust, ontology-driven LLM integration",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-04-14T00:00:00+00:00",
+  "pdfSha256": "bd15d58a147feb5ce3a7d299cb6f6f7ea0e4649d5810afa4b194f0cbb3d42bdd",
+  "source": "https://github.com/mblue9/BioHackEU25_preprint",
+  "event": "BioHackEU25"
+}

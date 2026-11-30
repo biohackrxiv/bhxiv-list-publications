@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/3x274",
+  "identifier": "10.37044/osf.io/3x274",
+  "title": "Enhancing multi-omic analyses through a federated microbiome analysis service",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-01-06T00:00:00+00:00",
+  "pdfSha256": "7907f337f6fa0fe1da8e156f42b1d7ef4d3d6e1977540a1df79de3a0ee61f235",
+  "source": "https://github.com/SandyRogers/biohack24-metagenomic-crates-report",
+  "event": "BH24EU"
+}

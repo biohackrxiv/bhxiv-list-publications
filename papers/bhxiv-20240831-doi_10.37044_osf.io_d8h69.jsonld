@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/d8h69",
+  "identifier": "10.37044/osf.io/d8h69",
+  "title": "The Plant Breeding Ontology (PBO): towards an ontology for the plant breeding community",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-08-31T00:00:00+00:00",
+  "pdfSha256": "5bf74b6e0bf64cd88b270f69a5d68ae45b8ad20c89ed7a9da3123d85bdaee3c4",
+  "source": "https://github.com/biohackathon-japan/bh24-plant-breeding-ontology",
+  "event": "BH24JP"
+}

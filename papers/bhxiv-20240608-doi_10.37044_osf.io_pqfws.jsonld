@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/pqfws",
+  "identifier": "10.37044/osf.io/pqfws",
+  "title": "Phenological Diversity Trends with Remote Sensing  Datacubes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-06-08T00:00:00+00:00",
+  "pdfSha256": "a47d09087bc0c602d31ff740df77428e0db13517d102b30eabacc797685fd246",
+  "source": "https://github.com/Samuel-Green/B-3-Hackathon-Project-6",
+  "event": "BCUBED24"
+}

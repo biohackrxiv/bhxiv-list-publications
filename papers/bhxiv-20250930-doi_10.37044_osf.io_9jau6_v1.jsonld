@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9jau6_v1",
+  "identifier": "10.37044/osf.io/9jau6_v1",
+  "title": "A Standards-Compliant, Multi-Modal Platform for Offline Access to SRA Metadata",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-09-30T00:00:00+00:00",
+  "pdfSha256": "ba4c28b3890968f2fef760521ee3cda124a0cf66bc9c175a42f8615b85710ca1",
+  "source": "https://github.com/biohackathon-japan/BH25-srake",
+  "event": "BH25JP"
+}

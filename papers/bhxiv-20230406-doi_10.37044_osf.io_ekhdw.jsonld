@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ekhdw",
+  "identifier": "10.37044/osf.io/ekhdw",
+  "title": "Improving Metadata Collection and Aggregation in Plant Phenotyping Experiments with MIAPPE Wizard and DataPLANT",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-04-06T00:00:00+00:00",
+  "pdfSha256": "73c5f080d1079eb6e48e2f2b71e8131b2b7b389c6e0c5f928edc05a48d35dad3",
+  "source": "https://github.com/arendd/biohackgermany22plant",
+  "event": "BH22DE"
+}

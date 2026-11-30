@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/4uskb",
+  "identifier": "10.37044/osf.io/4uskb",
+  "title": "BioHackJP 2023 Report R3: Expand the pathway analysis environment to non-model organisms",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-12T00:00:00+00:00",
+  "pdfSha256": "6e8ee9994abc6aebc85d38059dab151cc69b63dae74e6dfa24e2293b3f41de59",
+  "source": "https://github.com/biohackathon-japan/bh23-WikiPathways",
+  "event": "BH23JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gmk2h",
+  "identifier": "10.37044/osf.io/gmk2h",
+  "title": "BioHackEU23 report: Enabling FAIR Digital Objects with RO-Crate, Signposting and Bioschemas",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-10T00:00:00+00:00",
+  "pdfSha256": "4f45a53db03531fb27dbcee5d191c167b4a7639adf4bb664e85db81f6be47033",
+  "source": "https://github.com/ResearchObject/bh2023-enabling-fair-digital-objects",
+  "event": "BH23EU"
+}

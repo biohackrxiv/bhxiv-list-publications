@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/5ue2s_v1",
+  "identifier": "10.37044/osf.io/5ue2s_v1",
+  "title": "BioHackJP24 report: Running a WikiBlitz",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-02-07T00:00:00+00:00",
+  "pdfSha256": "1461ef34b601c3cf864bb5d807281485011c712a88e0a9fbd8808139e5119a89",
+  "source": "https://github.com/biohackathon-japan/bh24-wikiblitz",
+  "event": "BH24JP"
+}

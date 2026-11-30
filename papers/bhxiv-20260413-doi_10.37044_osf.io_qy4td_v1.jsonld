@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/qy4td_v1",
+  "identifier": "10.37044/osf.io/qy4td_v1",
+  "title": "GA4GH VRS for the Semantic Web",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-04-13T00:00:00+00:00",
+  "pdfSha256": "1fd3337503bcfce80e5feb02ad1b4afe0d68803afc727bbaf6e6396b0c0c0d67",
+  "source": "https://github.com/NuriaQueralt/BH24-ga4gh-vrs-rdf-schema",
+  "event": "BH24JP"
+}

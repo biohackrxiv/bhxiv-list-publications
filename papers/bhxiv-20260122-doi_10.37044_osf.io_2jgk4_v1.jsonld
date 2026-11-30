@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/2jgk4_v1",
+  "identifier": "10.37044/osf.io/2jgk4_v1",
+  "title": "METRICS - Monitoring of Key Performance Indicators for ELIXIR Services",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-01-22T00:00:00+00:00",
+  "pdfSha256": "96d7cbb64c7ef89559d260c72cdc5ed757fea8db5a696c890e2b04d2f6782286",
+  "source": "https://github.com/arendd/bh-europe_2025_metrics",
+  "event": "BioHackEU25"
+}

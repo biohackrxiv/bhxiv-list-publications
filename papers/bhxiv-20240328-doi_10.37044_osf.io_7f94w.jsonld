@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7f94w",
+  "identifier": "10.37044/osf.io/7f94w",
+  "title": "BioHackEU23: FAIR Workflow Execution with WfExS and Workflow Run Crate",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-03-28T00:00:00+00:00",
+  "pdfSha256": "c60ba3905863d00c7c18613b1652ee358a582eeb81dd0be805f8c96859331cc4",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2023/tree/main/10",
+  "event": "BH23EU"
+}

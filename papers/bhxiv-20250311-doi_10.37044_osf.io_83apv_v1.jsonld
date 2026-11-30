@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/83apv_v1",
+  "identifier": "10.37044/osf.io/83apv_v1",
+  "title": "Simplifying and Standardizing the Creation of Data Use Agreements for Life Sciences and Beyond - BH Germany2024",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-03-11T00:00:00+00:00",
+  "pdfSha256": "185aaff41cf3430b2b1896b94b13ad2c806a916e10ace41ef293e48b16389742",
+  "source": "https://github.com/feserm/biohack-de-2024",
+  "event": "BH24DE"
+}

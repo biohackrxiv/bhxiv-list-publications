@@ -38,6 +38,1140 @@
   "hasPart": [
     {
       "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8qdse",
+      "identifier": "10.37044/osf.io/8qdse",
+      "title": "Data validation and schema interoperability",
+      "dateAccepted": "2020-04-07T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/km9ux",
+      "identifier": "10.37044/osf.io/km9ux",
+      "title": "Logic Programming for the Biomedical Sciences",
+      "dateAccepted": "2020-04-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9d3cz",
+      "identifier": "10.37044/osf.io/9d3cz",
+      "title": "Comparison of SARS-CoV-2 variants with INSaFLU and galaxyproject",
+      "dateAccepted": "2020-05-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/b4zkp",
+      "identifier": "10.37044/osf.io/b4zkp",
+      "title": "Global analysis of human SARS-CoV-2 infection and host-virus interaction",
+      "dateAccepted": "2020-05-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xt7gw",
+      "identifier": "10.37044/osf.io/xt7gw",
+      "title": "Determining a novel feature-space for SARS-CoV-2 sequence data",
+      "dateAccepted": "2020-05-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/cu2s9",
+      "identifier": "10.37044/osf.io/cu2s9",
+      "title": "Characterization of Potential Drug Treatments for COVID-19 using Twitter",
+      "dateAccepted": "2020-06-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/esrc9",
+      "identifier": "10.37044/osf.io/esrc9",
+      "title": "TogoEx: the integration of gene expression data",
+      "dateAccepted": "2020-07-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gmbjv",
+      "identifier": "10.37044/osf.io/gmbjv",
+      "title": "Disease and pathway maps for Rare Diseases",
+      "dateAccepted": "2020-07-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9mnkb",
+      "identifier": "10.37044/osf.io/9mnkb",
+      "title": "Progress on Data Stewardship Wizard during BioHackathon Europe 2020",
+      "dateAccepted": "2020-12-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gzfa8",
+      "identifier": "10.37044/osf.io/gzfa8",
+      "title": "Linking PubDictionaries with UniBioDicts to support Community Curation",
+      "dateAccepted": "2020-12-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/93qf4",
+      "identifier": "10.37044/osf.io/93qf4",
+      "title": "Connecting molecular sequences to their voucher specimens",
+      "dateAccepted": "2021-03-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/b34vm",
+      "identifier": "10.37044/osf.io/b34vm",
+      "title": "SB4ER: an ELIXIR Service Bundle for Epidemic Response",
+      "dateAccepted": "2021-03-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/wu9et",
+      "identifier": "10.37044/osf.io/wu9et",
+      "title": "Knowledge graphs and wikidata subsetting",
+      "dateAccepted": "2021-04-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/v3jct",
+      "identifier": "10.37044/osf.io/v3jct",
+      "title": "Exploiting Bioschemas Markup to Populate IDPcentral",
+      "dateAccepted": "2021-06-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/5j7cm",
+      "identifier": "10.37044/osf.io/5j7cm",
+      "title": "SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants",
+      "dateAccepted": "2021-06-29T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/3dxhg",
+      "identifier": "10.37044/osf.io/3dxhg",
+      "title": "Measuring outcomes and impact from the BioHackathon Europe",
+      "dateAccepted": "2021-08-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/n6tcz",
+      "identifier": "10.37044/osf.io/n6tcz",
+      "title": "The COVID-19 epidemiology and monitoring ontology",
+      "dateAccepted": "2021-08-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gbt8p",
+      "identifier": "10.37044/osf.io/gbt8p",
+      "title": "Rapid metagenomic workflow using annotated 16S RNA dataset",
+      "dateAccepted": "2021-09-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/k8znb",
+      "identifier": "10.37044/osf.io/k8znb",
+      "title": "ELIXIR Software Management Plan for Life Sciences",
+      "dateAccepted": "2021-10-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/4ahng",
+      "identifier": "10.37044/osf.io/4ahng",
+      "title": "Network analysis of specimen co-collection",
+      "dateAccepted": "2021-12-07T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/cuvqw",
+      "identifier": "10.37044/osf.io/cuvqw",
+      "title": "DS Wizard Meets DAISY: A Romance Solving Data Protection Requirements in Data Management Planning",
+      "dateAccepted": "2021-12-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/y6gbq",
+      "identifier": "10.37044/osf.io/y6gbq",
+      "title": "Bioschemas data harvesting project report",
+      "dateAccepted": "2022-03-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/em3rk",
+      "identifier": "10.37044/osf.io/em3rk",
+      "title": "An iNaturalist-Pl@ntNet-workflow to identify plant-pollinator interactions \u2013 a case study of Isodontia mexicana",
+      "dateAccepted": "2022-05-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ybnx9",
+      "identifier": "10.37044/osf.io/ybnx9",
+      "title": "NBS Hack Week: Pilot study on ARRIVE guidelines E10 compliance",
+      "dateAccepted": "2022-05-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/wd3bu",
+      "identifier": "10.37044/osf.io/wd3bu",
+      "title": "GEM: Genome Editing Meta-database",
+      "dateAccepted": "2022-09-27T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/p85m9",
+      "identifier": "10.37044/osf.io/p85m9",
+      "title": "CWLD: Mapping colloquial wet lab language to ontologies",
+      "dateAccepted": "2022-11-12T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/n7qku",
+      "identifier": "10.37044/osf.io/n7qku",
+      "title": "Enhancement and Reusage of Biomedical Knowledge Graph Subsets",
+      "dateAccepted": "2022-11-17T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7f95d",
+      "identifier": "10.37044/osf.io/7f95d",
+      "title": "An ETL pipeline to construct the Intrinsically Disordered Proteins Knowledge Graph (IDP-KG) using Bioschemas JSON-LD data dumps",
+      "dateAccepted": "2022-11-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ep3xh",
+      "identifier": "10.37044/osf.io/ep3xh",
+      "title": "Mapping OHDSI OMOP Common Data Model and GA4GH Phenopackets for COVID-19 disease epidemics and analytics",
+      "dateAccepted": "2022-11-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ueqkj",
+      "identifier": "10.37044/osf.io/ueqkj",
+      "title": "Metadata for BioHackrXiv Markdown publications",
+      "dateAccepted": "2022-11-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/c724r",
+      "identifier": "10.37044/osf.io/c724r",
+      "title": "BioHackEU22 Project 22: Plant data exchange and standard interoperability",
+      "dateAccepted": "2022-12-20T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/c5wtr",
+      "identifier": "10.37044/osf.io/c5wtr",
+      "title": "Validating Subtype Specific Oncology Drug Predictions",
+      "dateAccepted": "2023-01-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/vn4dx",
+      "identifier": "10.37044/osf.io/vn4dx",
+      "title": "BioHackEU22 Report for Project 16: Make your own or favourite software available on your cluster with EasyBuild/EESSI",
+      "dateAccepted": "2023-01-28T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/n9dkg",
+      "identifier": "10.37044/osf.io/n9dkg",
+      "title": "Addressing sex bias in biological databases worldwide",
+      "dateAccepted": "2023-02-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/6rjvc",
+      "identifier": "10.37044/osf.io/6rjvc",
+      "title": "CiTO support for BioHackrXiv",
+      "dateAccepted": "2023-02-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/94e6h",
+      "identifier": "10.37044/osf.io/94e6h",
+      "title": "Empowering the community with notebooks for bespoke microbiome analyses",
+      "dateAccepted": "2023-02-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/79kje",
+      "identifier": "10.37044/osf.io/79kje",
+      "title": "An evaluation of EDAM coverage in the Tools Ecosystem and prototype integration of Galaxy and WorkflowHub systems",
+      "dateAccepted": "2023-02-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/2z6nu",
+      "identifier": "10.37044/osf.io/2z6nu",
+      "title": "Executing workflows in the cloud with WESkit",
+      "dateAccepted": "2023-02-21T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/mwk9f",
+      "identifier": "10.37044/osf.io/mwk9f",
+      "title": "Streamlining data brokering from Research Data Management platforms to ELIXIR Repositories",
+      "dateAccepted": "2023-02-23T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/mprew",
+      "identifier": "10.37044/osf.io/mprew",
+      "title": "Comparison of orthology finding tools using plant genes",
+      "dateAccepted": "2023-03-15T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/3b9gp",
+      "identifier": "10.37044/osf.io/3b9gp",
+      "title": "Enabling profile updates through the Data Discovery Engine (DDE)",
+      "dateAccepted": "2023-04-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/dsz3y",
+      "identifier": "10.37044/osf.io/dsz3y",
+      "title": "Onboarding suite for Federated EGA nodes",
+      "dateAccepted": "2023-04-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ekhdw",
+      "identifier": "10.37044/osf.io/ekhdw",
+      "title": "Improving Metadata Collection and Aggregation in Plant Phenotyping Experiments with MIAPPE Wizard and DataPLANT",
+      "dateAccepted": "2023-04-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/nstjb",
+      "identifier": "10.37044/osf.io/nstjb",
+      "title": "Operator dashboard for controlling the NeIC Sensitive Data Archive",
+      "dateAccepted": "2023-04-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/emc2f",
+      "identifier": "10.37044/osf.io/emc2f",
+      "title": "BioHackEU22 Report for Project 31: The What & How in data management: Improving connectivity between RDMkit and FAIR Cookbook",
+      "dateAccepted": "2023-06-15T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/p8n2t",
+      "identifier": "10.37044/osf.io/p8n2t",
+      "title": "BioHackathon Europe 2022 Paper for Project 3: Bioinforming",
+      "dateAccepted": "2023-06-15T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/yru4b",
+      "identifier": "10.37044/osf.io/yru4b",
+      "title": "Evaluating Oxigraph Server as a triple store for small and medium-sized datasets",
+      "dateAccepted": "2023-07-01T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/md73k",
+      "identifier": "10.37044/osf.io/md73k",
+      "title": "RDF Data integration using Shape Expressions",
+      "dateAccepted": "2023-07-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/mq54k",
+      "identifier": "10.37044/osf.io/mq54k",
+      "title": "BioHackJP 2023 Report R4: integration of glyco data with chemo-, geno-, lipid-omics and pathway data",
+      "dateAccepted": "2023-07-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/4uskb",
+      "identifier": "10.37044/osf.io/4uskb",
+      "title": "BioHackJP 2023 Report R3: Expand the pathway analysis environment to non-model organisms",
+      "dateAccepted": "2023-07-12T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/zytkj",
+      "identifier": "10.37044/osf.io/zytkj",
+      "title": "Machine learning of transcriptome data treated with DNA base editor",
+      "dateAccepted": "2023-07-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8ukwz",
+      "identifier": "10.37044/osf.io/8ukwz",
+      "title": "Redesign of the validation framework in LinkML",
+      "dateAccepted": "2023-07-18T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/q4zgx",
+      "identifier": "10.37044/osf.io/q4zgx",
+      "title": "Infrastructure for synthetic health data",
+      "dateAccepted": "2023-07-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/24jst",
+      "identifier": "10.37044/osf.io/24jst",
+      "title": "BioHackEU22 Report: Enhancing Research Data Management in Galaxy and Data Stewardship Wizard by utilising RO-Crates",
+      "dateAccepted": "2023-07-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ghzcx",
+      "identifier": "10.37044/osf.io/ghzcx",
+      "title": "BioHackJP 2023 Report R3: Plant data integration for findability across multiple databases",
+      "dateAccepted": "2023-09-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/spf3q",
+      "identifier": "10.37044/osf.io/spf3q",
+      "title": "Efforts to analyze pathways in non-model organisms",
+      "dateAccepted": "2023-10-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/rtgk9",
+      "identifier": "10.37044/osf.io/rtgk9",
+      "title": "Exploring the landscape of the genomic wastewater surveillance ecosystem: a roadmap towards standardization",
+      "dateAccepted": "2023-11-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/py5jq",
+      "identifier": "10.37044/osf.io/py5jq",
+      "title": "Rendering co-author graphs using linked-open-data from Wikidata",
+      "dateAccepted": "2023-11-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/k4rh6",
+      "identifier": "10.37044/osf.io/k4rh6",
+      "title": "The fourth annual Carnegie Mellon Libraries hackathon for biomedical data management, knowledge graphs, and deep learning",
+      "dateAccepted": "2023-11-28T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/mhsqp",
+      "identifier": "10.37044/osf.io/mhsqp",
+      "title": "BioHackEU23 report: Extending interoperability of experimental data using modular queries across biomedical resources",
+      "dateAccepted": "2023-12-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7y2jh",
+      "identifier": "10.37044/osf.io/7y2jh",
+      "title": "BioHackEU23 report: Enabling continuous RDM using Annotated Research Contexts with RO-Crate profiles for ISA",
+      "dateAccepted": "2024-01-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/rq2da",
+      "identifier": "10.37044/osf.io/rq2da",
+      "title": "Benchmarks for Bioinformatics Workflow Bake Offs",
+      "dateAccepted": "2024-01-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gmk2h",
+      "identifier": "10.37044/osf.io/gmk2h",
+      "title": "BioHackEU23 report: Enabling FAIR Digital Objects with RO-Crate, Signposting and Bioschemas",
+      "dateAccepted": "2024-01-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8kuzr",
+      "identifier": "10.37044/osf.io/8kuzr",
+      "title": "BioHackJP 2023 Report R1: Mapping human genome variations to their mouse counterparts for identifying disease model mouse strains",
+      "dateAccepted": "2024-01-20T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/d27fw",
+      "identifier": "10.37044/osf.io/d27fw",
+      "title": "BioHackJP 2023 Report R1:Improving phenotype ontology interoperability",
+      "dateAccepted": "2024-01-24T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/yxunp",
+      "identifier": "10.37044/osf.io/yxunp",
+      "title": "Bioschemas Resource Index for Chem and Plants",
+      "dateAccepted": "2024-01-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8km9j",
+      "identifier": "10.37044/osf.io/8km9j",
+      "title": "Improving Bioschemas creation and community adoption through process improvements, tool development, and advancing compliance to FAIR standards",
+      "dateAccepted": "2024-02-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/fy49g",
+      "identifier": "10.37044/osf.io/fy49g",
+      "title": "Genome Annotation and Other Post-Assembly Workflows for the Tree of Life",
+      "dateAccepted": "2024-02-12T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/qvftj",
+      "identifier": "10.37044/osf.io/qvftj",
+      "title": "Metadata handling for BioHackathon publications through BioHackrXiv",
+      "dateAccepted": "2024-02-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/t94g8",
+      "identifier": "10.37044/osf.io/t94g8",
+      "title": "Building Towards a Machine-Actionable Software Management Plan: A BioHackathon Europe 2023 Report",
+      "dateAccepted": "2024-03-19T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7f94w",
+      "identifier": "10.37044/osf.io/7f94w",
+      "title": "BioHackEU23: FAIR Workflow Execution with WfExS and Workflow Run Crate",
+      "dateAccepted": "2024-03-28T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/qjbxc",
+      "identifier": "10.37044/osf.io/qjbxc",
+      "title": "How to increase the findability, visibility, and impact of Galaxy tools for your scientific community",
+      "dateAccepted": "2024-04-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/at9f7",
+      "identifier": "10.37044/osf.io/at9f7",
+      "title": "Secure data-out API - enabling encrypted htsget transactions",
+      "dateAccepted": "2024-04-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/w8dsz",
+      "identifier": "10.37044/osf.io/w8dsz",
+      "title": "Enhancing the image analysis community in Galaxy",
+      "dateAccepted": "2024-04-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/zxc8m",
+      "identifier": "10.37044/osf.io/zxc8m",
+      "title": "Synergising ELIXIR resources for training in systems biology",
+      "dateAccepted": "2024-04-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/dpnry",
+      "identifier": "10.37044/osf.io/dpnry",
+      "title": "SPARQL services for InterMine databases",
+      "dateAccepted": "2024-04-24T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/s7tru",
+      "identifier": "10.37044/osf.io/s7tru",
+      "title": "How to improve the annotation of Galaxy resources? Outcomes of an online hackathon for improving the annotation of Galaxy resources for microbial data resources",
+      "dateAccepted": "2024-04-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/pqfws",
+      "identifier": "10.37044/osf.io/pqfws",
+      "title": "Phenological Diversity Trends with Remote Sensing  Datacubes",
+      "dateAccepted": "2024-06-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/uf7d3",
+      "identifier": "10.37044/osf.io/uf7d3",
+      "title": "VIB Hackathon on spatial omics tools and methods",
+      "dateAccepted": "2024-06-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9kcfx",
+      "identifier": "10.37044/osf.io/9kcfx",
+      "title": "An analysis of sex ratios using a biodiversity data cube",
+      "dateAccepted": "2024-07-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/wr93q",
+      "identifier": "10.37044/osf.io/wr93q",
+      "title": "Ontologies for single-cell experiments",
+      "dateAccepted": "2024-08-29T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/6qrau",
+      "identifier": "10.37044/osf.io/6qrau",
+      "title": "DBCLS BioHackathon 2024 report: Everything about workflow and container",
+      "dateAccepted": "2024-08-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/d8h69",
+      "identifier": "10.37044/osf.io/d8h69",
+      "title": "The Plant Breeding Ontology (PBO): towards an ontology for the plant breeding community",
+      "dateAccepted": "2024-08-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/fyj7z",
+      "identifier": "10.37044/osf.io/fyj7z",
+      "title": "DBCLS BioHackathon 2024 Report for Project: Human Glycome Atlas",
+      "dateAccepted": "2024-08-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xvrcm",
+      "identifier": "10.37044/osf.io/xvrcm",
+      "title": "Revisiting SRAmetadb.sqlite",
+      "dateAccepted": "2024-08-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/qxpn8",
+      "identifier": "10.37044/osf.io/qxpn8",
+      "title": "Expanding data on cultivation media and microbial traits",
+      "dateAccepted": "2024-09-05T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/vcyr7",
+      "identifier": "10.37044/osf.io/vcyr7",
+      "title": "Unveiling ecological dynamics through simulation and visualization of biodiversity data cubes",
+      "dateAccepted": "2024-10-28T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/un2rw",
+      "identifier": "10.37044/osf.io/un2rw",
+      "title": "INTOXICOM Workshop Report: FAIRification of Toxicological Research Output: Leveraging ELIXIR Resources",
+      "dateAccepted": "2024-11-05T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7whtf",
+      "identifier": "10.37044/osf.io/7whtf",
+      "title": "Publishing FAIR datasets from Bioimaging repositories",
+      "dateAccepted": "2024-12-09T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/b4j7y",
+      "identifier": "10.37044/osf.io/b4j7y",
+      "title": "BioHack24 report: Using discovered RDF schemes: a compilation of potential use cases for shapes reusage",
+      "dateAccepted": "2024-12-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/fd6we",
+      "identifier": "10.37044/osf.io/fd6we",
+      "title": "BioHack24 report: Toward improving mechanisms for extracting RDF shapes from large inputs",
+      "dateAccepted": "2024-12-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/n43qx",
+      "identifier": "10.37044/osf.io/n43qx",
+      "title": "Exploring Bioinformatics in the Wild: Insights from Real LLM Conversations",
+      "dateAccepted": "2024-12-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7dux8",
+      "identifier": "10.37044/osf.io/7dux8",
+      "title": "On the value of data",
+      "dateAccepted": "2024-12-18T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8ck3e",
+      "identifier": "10.37044/osf.io/8ck3e",
+      "title": "1st SpatialData Developer Workshop",
+      "dateAccepted": "2024-12-20T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/3x274",
+      "identifier": "10.37044/osf.io/3x274",
+      "title": "Enhancing multi-omic analyses through a federated microbiome analysis service",
+      "dateAccepted": "2025-01-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/x9d6b_v1",
+      "identifier": "10.37044/osf.io/x9d6b_v1",
+      "title": "BioHackEU24 report: Creating user benefit from ARC-ISA RO-Crate machine-actionability & Increasing FAIRness of digital agrosystem resources by extending Bioschemas",
+      "dateAccepted": "2025-02-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/5ue2s_v1",
+      "identifier": "10.37044/osf.io/5ue2s_v1",
+      "title": "BioHackJP24 report: Running a WikiBlitz",
+      "dateAccepted": "2025-02-07T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gzyxq_v1",
+      "identifier": "10.37044/osf.io/gzyxq_v1",
+      "title": "BioHackGermany24 report: User-friendly ISA-based metadata annotation of life science experiments with ISA Wizard",
+      "dateAccepted": "2025-02-07T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/p9u42_v1",
+      "identifier": "10.37044/osf.io/p9u42_v1",
+      "title": "BioHackEU24 report: ORCID and ROR identifiers in BioHackrXiv reports",
+      "dateAccepted": "2025-03-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/83apv_v1",
+      "identifier": "10.37044/osf.io/83apv_v1",
+      "title": "Simplifying and Standardizing the Creation of Data Use Agreements for Life Sciences and Beyond - BH Germany2024",
+      "dateAccepted": "2025-03-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/m7xr6_v1",
+      "identifier": "10.37044/osf.io/m7xr6_v1",
+      "title": "Report: Workshop on connecting Knowledge Graphs with BioChatter",
+      "dateAccepted": "2025-03-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/pzmue_v1",
+      "identifier": "10.37044/osf.io/pzmue_v1",
+      "title": "Secure Processing Environments as a Service in the de.NBI Cloud",
+      "dateAccepted": "2025-03-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/hbw6m_v1",
+      "identifier": "10.37044/osf.io/hbw6m_v1",
+      "title": "Development of FAIR image analysis workflows and training in Galaxy",
+      "dateAccepted": "2025-03-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/4sgdq_v1",
+      "identifier": "10.37044/osf.io/4sgdq_v1",
+      "title": "An assessment of Croissant ML metadata descriptors for AI-ready datasets",
+      "dateAccepted": "2025-04-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/c8jw6_v1",
+      "identifier": "10.37044/osf.io/c8jw6_v1",
+      "title": "Persistence, metadata collection and re-architecture of BioHackrXiv",
+      "dateAccepted": "2025-04-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/dsgnw_v1",
+      "identifier": "10.37044/osf.io/dsgnw_v1",
+      "title": "BioHackEU24 report: Integrating Bioconductor packages with the ELIXIR Research Software Ecosystem using EDAM",
+      "dateAccepted": "2025-04-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8m5ey_v1",
+      "identifier": "10.37044/osf.io/8m5ey_v1",
+      "title": "Enhancing bio.tools by Semantic Literature Mining",
+      "dateAccepted": "2025-05-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/chbsj_v1",
+      "identifier": "10.37044/osf.io/chbsj_v1",
+      "title": "Reusable RDM Planning Environments for Trainings and Workshops: A BioHackathon Europe 2024 Report",
+      "dateAccepted": "2025-05-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ptmg5_v1",
+      "identifier": "10.37044/osf.io/ptmg5_v1",
+      "title": "BioHackEU24 report: Expanding FAIR database integration through elucidation and transformation of underlying graph schemas",
+      "dateAccepted": "2025-05-17T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xza73_v1",
+      "identifier": "10.37044/osf.io/xza73_v1",
+      "title": "Leveraging RDF and CURIE metadata resolution with identifiers.org",
+      "dateAccepted": "2025-06-02T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/3a8cn_v1",
+      "identifier": "10.37044/osf.io/3a8cn_v1",
+      "title": "Addressing Background Genomic and Environmental Effects on Health through Accelerated Computing and Machine Learning: Results from the 2025 Hackathon at Carnegie Mellon University",
+      "dateAccepted": "2025-06-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/etp3g_v1",
+      "identifier": "10.37044/osf.io/etp3g_v1",
+      "title": "Software Quality Indicators: extraction, categorisation and recommendations from canonical sources",
+      "dateAccepted": "2025-06-11T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/vtq5f_v1",
+      "identifier": "10.37044/osf.io/vtq5f_v1",
+      "title": "Oncomatch- Optimizing Oncology Combination Therapy Prediction",
+      "dateAccepted": "2025-06-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xb4ut_v1",
+      "identifier": "10.37044/osf.io/xb4ut_v1",
+      "title": "Enhancing Digital Infrastructures and Data Handling Practices for Single Specimen Barcoding - the 2024 BGE Barcoding Hackathon",
+      "dateAccepted": "2025-06-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/vbw4t_v1",
+      "identifier": "10.37044/osf.io/vbw4t_v1",
+      "title": "AI for Computational Biology: Highlights from the first BioAI Hackathon at University of Warsaw",
+      "dateAccepted": "2025-07-03T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8kap3_v1",
+      "identifier": "10.37044/osf.io/8kap3_v1",
+      "title": "A Lightweight PURL Resolver for Linked Life Science Data",
+      "dateAccepted": "2025-09-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9jau6_v1",
+      "identifier": "10.37044/osf.io/9jau6_v1",
+      "title": "A Standards-Compliant, Multi-Modal Platform for Offline Access to SRA Metadata",
+      "dateAccepted": "2025-09-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/qd5sz_v1",
+      "identifier": "10.37044/osf.io/qd5sz_v1",
+      "title": "DBCLS BioHackathon 2025 report: Creation and Publication Analytical Workflow of Creators' Interests",
+      "dateAccepted": "2025-09-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/wj8bz_v1",
+      "identifier": "10.37044/osf.io/wj8bz_v1",
+      "title": "Translating and Formalizing the MIRAGE Guidelines to a Prototype MIRAGE Ontology and DCAT3 Extension Vocabulary for Glycomics Data Management",
+      "dateAccepted": "2025-09-30T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/pza7v_v1",
+      "identifier": "10.37044/osf.io/pza7v_v1",
+      "title": "AI in Practice: Insights from a Community Survey of Biohackathon Participants",
+      "dateAccepted": "2025-10-12T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/4f763_v1",
+      "identifier": "10.37044/osf.io/4f763_v1",
+      "title": "on2vec: Ontology Embeddings with Graph Neural Networks and Sentence Transformers",
+      "dateAccepted": "2025-10-21T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7s6da_v1",
+      "identifier": "10.37044/osf.io/7s6da_v1",
+      "title": "DBCLS BioHackathon 2025 report on the WikiBlitz",
+      "dateAccepted": "2025-10-24T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/g4rk2_v1",
+      "identifier": "10.37044/osf.io/g4rk2_v1",
+      "title": "A Blueprint for Open Science: How Transatlantic Teams Built and Deployed Knowledge Graphs to Enable Biological (AI) Models",
+      "dateAccepted": "2025-11-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xvrud_v1",
+      "identifier": "10.37044/osf.io/xvrud_v1",
+      "title": "BioHackEU25 report: Scop3PTM Next - Interactive visualization of PTM data across sequence, structure and interactions",
+      "dateAccepted": "2025-11-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/gv2ac_v1",
+      "identifier": "10.37044/osf.io/gv2ac_v1",
+      "title": "Mining the potential of knowledge graphs for metadata on training",
+      "dateAccepted": "2025-11-29T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8qeh5_v1",
+      "identifier": "10.37044/osf.io/8qeh5_v1",
+      "title": "MCP server tools with RDF shapes",
+      "dateAccepted": "2025-12-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xhkc3_v1",
+      "identifier": "10.37044/osf.io/xhkc3_v1",
+      "title": "Decoding Complex Genotype-Phenotype Interactions by Discretizing the Genome",
+      "dateAccepted": "2025-12-17T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/cy65w_v1",
+      "identifier": "10.37044/osf.io/cy65w_v1",
+      "title": "Increasing FAIRness in agrosystem sciences and plant phenomics",
+      "dateAccepted": "2025-12-19T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/hw2fj_v1",
+      "identifier": "10.37044/osf.io/hw2fj_v1",
+      "title": "Enhancement of the Interoperability of Trait Data on Genetic Resources between Japan and France",
+      "dateAccepted": "2025-12-23T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/m37f2_v1",
+      "identifier": "10.37044/osf.io/m37f2_v1",
+      "title": "QPX: Pathway analysis environment",
+      "dateAccepted": "2026-01-06T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/2jgk4_v1",
+      "identifier": "10.37044/osf.io/2jgk4_v1",
+      "title": "METRICS - Monitoring of Key Performance Indicators for ELIXIR Services",
+      "dateAccepted": "2026-01-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/un6cd_v1",
+      "identifier": "10.37044/osf.io/un6cd_v1",
+      "title": "BH25DE report: On the path to machine-actionable training materials",
+      "dateAccepted": "2026-01-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/8ktd6_v1",
+      "identifier": "10.37044/osf.io/8ktd6_v1",
+      "title": "Bidirectional bridge: GitHub  \u21c4  bio.tools",
+      "dateAccepted": "2026-02-24T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ey4c5_v1",
+      "identifier": "10.37044/osf.io/ey4c5_v1",
+      "title": "Tools to develop constraint-based models in R: adapting existing toolboxes",
+      "dateAccepted": "2026-03-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/tsxby_v1",
+      "identifier": "10.37044/osf.io/tsxby_v1",
+      "title": "Evolving FAIR Image Analysis in Galaxy for Cross-domain and AI-ready Applications",
+      "dateAccepted": "2026-03-31T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ncrkm_v1",
+      "identifier": "10.37044/osf.io/ncrkm_v1",
+      "title": "Minimal information standardization of phenomic experimental data in animals",
+      "dateAccepted": "2026-04-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/qy4td_v1",
+      "identifier": "10.37044/osf.io/qy4td_v1",
+      "title": "GA4GH VRS for the Semantic Web",
+      "dateAccepted": "2026-04-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/x5v6b_v1",
+      "identifier": "10.37044/osf.io/x5v6b_v1",
+      "title": "Improving package annotation in metabolomics and proteomics via robust, ontology-driven LLM integration",
+      "dateAccepted": "2026-04-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/64dfv_v1",
+      "identifier": "10.37044/osf.io/64dfv_v1",
+      "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
+      "dateAccepted": "2026-05-01T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/zf2qj_v1",
+      "identifier": "10.37044/osf.io/zf2qj_v1",
+      "title": "INTOXICOM Workshop Report: Systems Biology Models for Toxicology",
+      "dateAccepted": "2026-05-20T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9ej32_v1",
+      "identifier": "10.37044/osf.io/9ej32_v1",
+      "title": "Bioconductor Spatial Data and Image Analysis Hackathon",
+      "dateAccepted": "2026-06-14T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/acxky_v1",
+      "identifier": "10.37044/osf.io/acxky_v1",
+      "title": "Eurobioc2026 BiocContainer Report",
+      "dateAccepted": "2026-06-15T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/auhzg_v1",
+      "identifier": "10.37044/osf.io/auhzg_v1",
+      "title": "Rendering SSSOM ontology mappings as RDF named graphs and RDF 1.2 triple terms",
+      "dateAccepted": "2026-06-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/ywsmq_v1",
+      "identifier": "10.37044/osf.io/ywsmq_v1",
+      "title": "BiocExecute: Make package functions or workflows executable from the command line",
+      "dateAccepted": "2026-06-19T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/cd9s6_v1",
+      "identifier": "10.37044/osf.io/cd9s6_v1",
+      "title": "Maintaining and refining the Tidyomics ecosystem: enhancing core packages and interoperability for EuroBioc2026",
+      "dateAccepted": "2026-07-08T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/6v5ra_v1",
+      "identifier": "10.37044/osf.io/6v5ra_v1",
+      "title": "Measure before you rewrite: ablation-driven redesign of LLM-facing RDF schema documentation in TogoMCP",
+      "dateAccepted": "2026-07-26T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/2hbqf_v1",
+      "identifier": "10.37044/osf.io/2hbqf_v1",
+      "title": "Variant annotation in RDF for clinical trials matching",
+      "dateAccepted": "2026-08-09T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/jazsb_v1",
+      "identifier": "10.37044/osf.io/jazsb_v1",
+      "title": "Variant representation in RDF",
+      "dateAccepted": "2026-08-09T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/dfwm9_v1",
+      "identifier": "10.37044/osf.io/dfwm9_v1",
+      "title": "4th BioHackathon Germany report: Exploring Gamification Strategies to Enhance Bioinformatics Training",
+      "dateAccepted": "2026-08-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/mhvbs_v1",
+      "identifier": "10.37044/osf.io/mhvbs_v1",
+      "title": "BioHackSWAT4HCLS25 report: Towards an interactive mapping experience for data owners",
+      "dateAccepted": "2026-08-17T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/9mj78_v1",
+      "identifier": "10.37044/osf.io/9mj78_v1",
+      "title": "Enhancing e!DAL-PGP: A Modern Data Submission Platform for Plant Science Research Data",
+      "dateAccepted": "2026-08-27T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/e5g6s_v1",
+      "identifier": "10.37044/osf.io/e5g6s_v1",
+      "title": "AI-Assisted Variant Review Across Asia: Country-Level Expert Panels, Regional Collaboration, and Global Knowledge Sharing",
+      "dateAccepted": "2026-09-04T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/dqm3j_v1",
+      "identifier": "10.37044/osf.io/dqm3j_v1",
+      "title": "Building InterMine databases from RDF Portal",
+      "dateAccepted": "2026-09-18T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/su8kx_v1",
+      "identifier": "10.37044/osf.io/su8kx_v1",
+      "title": "DBCLS BioHackathon 2026 report: Variant representation in RDF for precision medicine",
+      "dateAccepted": "2026-09-18T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/7egfm_v1",
+      "identifier": "10.37044/osf.io/7egfm_v1",
+      "title": "DBCLS BioHackathon 2026 report: QPX: Pathway analysis environment for non-model organisms",
+      "dateAccepted": "2026-09-19T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/p87z6_v1",
+      "identifier": "10.37044/osf.io/p87z6_v1",
+      "title": "DBCLS BioHackathon 2026 report: Open, Reproducible Extraction of Data-Entity References from the Biomedical Literature \u2013 with Entry-Level Resolution via Identifiers.org / TogoID",
+      "dateAccepted": "2026-09-20T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/jh3m7_v1",
+      "identifier": "10.37044/osf.io/jh3m7_v1",
+      "title": "BioHackrXiv: Creating a federated publishing platform",
+      "dateAccepted": "2026-09-22T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/xev4p_v1",
+      "identifier": "10.37044/osf.io/xev4p_v1",
+      "title": "DBCLS BioHackathon 2026 report: A knowledge base for the Marchantia genome database MarpolBase",
+      "dateAccepted": "2026-09-25T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/hm9fn_v1",
+      "identifier": "10.37044/osf.io/hm9fn_v1",
+      "title": "DBCLS BioHackathon 2026 report: An interactive, harmonised BioSample metadata resource for biological sample discovery",
+      "dateAccepted": "2026-10-10T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/vxgka_v1",
+      "identifier": "10.37044/osf.io/vxgka_v1",
+      "title": "BioHackrXiv: Hacking for better PDFs",
+      "dateAccepted": "2026-10-13T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/kxqb7_v1",
+      "identifier": "10.37044/osf.io/kxqb7_v1",
+      "title": "ZebraSeek integrates complementary facial and clinical evidence for rare disease prioritization",
+      "dateAccepted": "2026-10-16T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.37044/osf.io/76thg_v1",
+      "identifier": "10.37044/osf.io/76thg_v1",
+      "title": "DBCLS BioHackathon 2026 report: Mass spectrometry data analysis workflow and visualization towards trans-omics research",
+      "dateAccepted": "2026-10-21T00:00:00+00:00"
+    },
+    {
+      "@type": "ScholarlyArticle",
       "@id": "https://doi.org/10.5281/zenodo.24629504",
       "identifier": "10.5281/zenodo.24629504",
       "title": "BioHackrXiv template this is an example of a (too) long title mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla c wjfc wjknwjek nwjkwen jk",

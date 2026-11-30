@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9d3cz",
+  "identifier": "10.37044/osf.io/9d3cz",
+  "title": "Comparison of SARS-CoV-2 variants with INSaFLU and galaxyproject",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-05-14T00:00:00+00:00",
+  "pdfSha256": "61ddf3d89eb05339622b1fc808e42a65dfbca5361c1c7ae42e0b5814e8932764",
+  "event": "C19BH20"
+}

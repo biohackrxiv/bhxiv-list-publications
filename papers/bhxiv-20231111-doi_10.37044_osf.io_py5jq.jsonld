@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/py5jq",
+  "identifier": "10.37044/osf.io/py5jq",
+  "title": "Rendering co-author graphs using linked-open-data from Wikidata",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-11-11T00:00:00+00:00",
+  "pdfSha256": "32586728e34991c841d9330b02fb9c0707a333457f6e00636fa13293dc0417ed",
+  "source": "https://github.com/egonw/biohackathon-europe-wikidata",
+  "event": "BH23EU"
+}

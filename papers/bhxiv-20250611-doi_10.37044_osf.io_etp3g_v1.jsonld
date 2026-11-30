@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/etp3g_v1",
+  "identifier": "10.37044/osf.io/etp3g_v1",
+  "title": "Software Quality Indicators: extraction, categorisation and recommendations from canonical sources",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-06-11T00:00:00+00:00",
+  "pdfSha256": "ad698b17ca3f18f7aa77d43577352b725a6f59c8b206dbfa7f5d1877a74458cc",
+  "source": "https://github.com/EvaMart/bh24-project5-report",
+  "event": "BH24EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/pza7v_v1",
+  "identifier": "10.37044/osf.io/pza7v_v1",
+  "title": "AI in Practice: Insights from a Community Survey of Biohackathon Participants",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-10-12T00:00:00+00:00",
+  "pdfSha256": "f4776440f174c70b0bb0202cf6ea17b57502d97dc616ef1e6f3635e0e9b1e9a9",
+  "source": "https://github.com/biohackathon-japan/BH25-ai-survey",
+  "event": "BH25JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/md73k",
+  "identifier": "10.37044/osf.io/md73k",
+  "title": "RDF Data integration using Shape Expressions",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-04T00:00:00+00:00",
+  "pdfSha256": "dd95d0901a9edbfccd5bf8d0a237a7035b5c54511cac722183ff4a0d9d8359a4",
+  "source": "https://github.com/biohackathon-japan/bh23-dataintegrationshex",
+  "event": "BH23JP"
+}

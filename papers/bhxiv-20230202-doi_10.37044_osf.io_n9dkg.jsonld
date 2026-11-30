@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/n9dkg",
+  "identifier": "10.37044/osf.io/n9dkg",
+  "title": "Addressing sex bias in biological databases worldwide",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-02-02T00:00:00+00:00",
+  "pdfSha256": "03eddfcddecadc20f6e3f977476dac5d531b02c608ea12e53a6945d9dd3b8f3a",
+  "source": "https://github.com/social-link-analytics-group-bsc/biohackathon-project-35",
+  "event": "BH21EU"
+}

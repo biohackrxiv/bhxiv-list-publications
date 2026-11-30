@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/auhzg_v1",
+  "identifier": "10.37044/osf.io/auhzg_v1",
+  "title": "Rendering SSSOM ontology mappings as RDF named graphs and RDF 1.2 triple terms",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-06-16T00:00:00+00:00",
+  "pdfSha256": "11b4cf1c8bf7b271eb75fe6e54b9b400b3d92bd698ac43202be35af9a2d47535",
+  "source": "https://github.com/andrawaag/oviedo-goblin-hackathon26",
+  "event": "GOBLINHack26"
+}

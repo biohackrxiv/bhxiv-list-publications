@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/hbw6m_v1",
+  "identifier": "10.37044/osf.io/hbw6m_v1",
+  "title": "Development of FAIR image analysis workflows and training in Galaxy",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-03-13T00:00:00+00:00",
+  "pdfSha256": "14baa22d2d3b67a003360b3c36cb0ad6cc3753a7b6aebd9552c13bc609490e4c",
+  "source": "https://github.com/matuskalas/bh2024-preprint",
+  "event": "BH24EU"
+}

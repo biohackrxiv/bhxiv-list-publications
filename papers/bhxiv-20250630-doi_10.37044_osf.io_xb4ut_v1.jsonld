@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xb4ut_v1",
+  "identifier": "10.37044/osf.io/xb4ut_v1",
+  "title": "Enhancing Digital Infrastructures and Data Handling Practices for Single Specimen Barcoding - the 2024 BGE Barcoding Hackathon",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-06-30T00:00:00+00:00",
+  "pdfSha256": "5ce1eb91ce71c90904e69f746c1b50a8eee8f4b9d129de3911bea69e1138446a",
+  "source": "https://github.com/bge-barcoding/BGE-Barcoding-Hackathon-Report",
+  "event": "BGEBH24"
+}

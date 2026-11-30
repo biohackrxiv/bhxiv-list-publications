@@ -4,7 +4,10 @@ This repository is the **authoritative list of papers BioHackrXiv has accepted**
 Zenodo holds the papers; this holds the fact that we said yes, when, and to which
 exact file.
 
-One JSON-LD file per accepted version, in `papers/`, named after the DOI.
+One JSON-LD file per accepted version, in `papers/`, named
+`bhxiv-<acceptance date>-doi_<DOI>.jsonld` — the date because a ledger is a list of
+decisions rather than a list of DOIs, and the DOI because that is what makes the file
+unique.
 `index.json` is generated from them and must not be edited.
 
 ## Why this exists
@@ -21,7 +24,8 @@ goes stale the moment a published record's metadata is edited.
 
 ## The records
 
-`papers/10.5281_zenodo.24497647.jsonld` (the DOI's slash is flattened to `_`):
+`papers/bhxiv-20261129-doi_10.5281_zenodo.24497647.jsonld` — the acceptance date, then
+the DOI with its slash flattened to `_`:
 
 ```json
 {

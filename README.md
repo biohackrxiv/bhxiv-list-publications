@@ -37,7 +37,7 @@ the DOI with its slash flattened to `_`:
   "title": "BioHackEU23 report: …",
   "type": "Text",
   "publisher": "BioHackrXiv",
-  "event": "accepted",
+  "ledgerEvent": "accepted",
   "dateAccepted": "2026-11-28T09:00:24+00:00",
   "pdfSha256": "c9169ada1a5e53aeb839dda6907977269b35442a2b1500c4c9f205dcc635106c",
   "isVersionOf": "https://doi.org/10.5281/zenodo.24466632"
@@ -55,7 +55,8 @@ reads it — but the keys are not private names: each one resolves, through
 | `title` | `dcterms:title` | so the list is readable and greppable without a network |
 | `type` | `dcterms:type` | `dcmitype:Text` |
 | `publisher` | `dcterms:publisher` | the venue that accepted it |
-| `event` | `bhxiv:ledgerEvent` | `bhxiv:Accepted` or `bhxiv:Withdrawn` |
+| `ledgerEvent` | `bhxiv:ledgerEvent` | `bhxiv:Accepted` or `bhxiv:Withdrawn` |
+| `event` | `bhxiv:event` | the BioHackathon the paper belongs to (`BH26JP`), absent when it was not known |
 | `dateAccepted` | `dcterms:dateAccepted` | the editorial decision |
 | `dateWithdrawn` | `bhxiv:dateWithdrawn` | only when `event` is `withdrawn` |
 | `description` | `dcterms:description` | the note explaining a withdrawal |
@@ -79,6 +80,7 @@ with whatever else it knows about that DOI:
     http://purl.org/dc/terms/publisher    BioHackrXiv
     http://purl.org/dc/terms/dateAccepted 2026-11-28T09:00:24+00:00
     https://biohackrxiv.org/ns#ledgerEvent https://biohackrxiv.org/ns#Accepted
+    https://biohackrxiv.org/ns#event       BH26JP
     https://biohackrxiv.org/ns#pdfSha256  c9169ada…
     http://purl.org/dc/terms/isVersionOf  https://doi.org/10.5281/zenodo.24466632
 ```

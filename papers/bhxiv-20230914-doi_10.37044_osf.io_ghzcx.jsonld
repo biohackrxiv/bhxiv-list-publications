@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ghzcx",
+  "identifier": "10.37044/osf.io/ghzcx",
+  "title": "BioHackJP 2023 Report R3: Plant data integration for findability across multiple databases",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-09-14T00:00:00+00:00",
+  "pdfSha256": "279d0964026afdb8559afec93404796d81d8e6f57a555740c3bf0f49b690e679",
+  "source": "https://github.com/biohackathon-japan/bh23-plant",
+  "event": "BH23JP"
+}

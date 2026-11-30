@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/3a8cn_v1",
+  "identifier": "10.37044/osf.io/3a8cn_v1",
+  "title": "Addressing Background Genomic and Environmental Effects on Health through Accelerated Computing and Machine Learning: Results from the 2025 Hackathon at Carnegie Mellon University",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-06-04T00:00:00+00:00",
+  "pdfSha256": "0326765644e3f3e832fbedfeaf35fb786221e9efea5969e9d22f098e76110ff2",
+  "source": "https://github.com/huajinw/biohackathon2025_paper",
+  "event": "CMUDNA25"
+}

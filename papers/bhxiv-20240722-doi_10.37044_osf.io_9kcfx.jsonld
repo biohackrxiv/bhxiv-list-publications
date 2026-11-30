@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9kcfx",
+  "identifier": "10.37044/osf.io/9kcfx",
+  "title": "An analysis of sex ratios using a biodiversity data cube",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-07-22T00:00:00+00:00",
+  "pdfSha256": "a3aaf84a293378e581aff671a8cf22a6cc4c8b728aa4c3ba7607ce985d5a7aeb",
+  "source": "https://github.com/qgroom/proj12_bcubed_hack",
+  "event": "BCUBED24"
+}

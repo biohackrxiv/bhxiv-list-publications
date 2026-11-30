@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/jh3m7_v1",
+  "identifier": "10.37044/osf.io/jh3m7_v1",
+  "title": "BioHackrXiv: Creating a federated publishing platform",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-22T00:00:00+00:00",
+  "pdfSha256": "deec0184b0cc35a7bf2912942a60bf3dd6c270f4d5a39a45122b2451533cb755",
+  "source": "https://github.com/biohackrxiv/bhxiv-metadata/tree/main/doc/japan_biohackathon2025",
+  "event": "BH25JP"
+}

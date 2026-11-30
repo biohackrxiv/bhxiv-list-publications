@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8ck3e",
+  "identifier": "10.37044/osf.io/8ck3e",
+  "title": "1st SpatialData Developer Workshop",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-20T00:00:00+00:00",
+  "pdfSha256": "6e614706c92187353b4f86749f7b8ac047af4b083a11f149b0935e1f9cd60591",
+  "source": "https://github.com/scverse/spatialdata-basel-workshop-2024",
+  "event": "SDDW24"
+}

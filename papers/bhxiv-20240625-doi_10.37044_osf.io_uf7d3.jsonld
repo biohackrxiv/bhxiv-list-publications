@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/uf7d3",
+  "identifier": "10.37044/osf.io/uf7d3",
+  "title": "VIB Hackathon on spatial omics tools and methods",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-06-25T00:00:00+00:00",
+  "pdfSha256": "cea1751d61cdf7fb525af9ad23c7d0066dea326f77cbc0aa6ce9f0bee2f16d5f",
+  "source": "https://github.com/saeyslab/VIB_Hackathon_June_2024",
+  "event": "VIB24"
+}

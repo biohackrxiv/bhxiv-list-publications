@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/mprew",
+  "identifier": "10.37044/osf.io/mprew",
+  "title": "Comparison of orthology finding tools using plant genes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-03-15T00:00:00+00:00",
+  "pdfSha256": "f232729b4caf77295750b9011ee8cc448a96b135f9c52859e70f5ce1352d12b4",
+  "source": "https://github.com/ktamura2021/rois-ds-joint-2022",
+  "event": "BH22JP"
+}

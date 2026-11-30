@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ueqkj",
+  "identifier": "10.37044/osf.io/ueqkj",
+  "title": "Metadata for BioHackrXiv Markdown publications",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-11-30T00:00:00+00:00",
+  "pdfSha256": "0b6f1193dd1a7b0b5ca980c29b770a3bcdb2f7f40bbdd6752b56b3d667f71260",
+  "source": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+  "event": "BH20EU justdoi:10.7717/peerj-cs.147 justdoi:10.48550/arXiv.1407.3561"
+}

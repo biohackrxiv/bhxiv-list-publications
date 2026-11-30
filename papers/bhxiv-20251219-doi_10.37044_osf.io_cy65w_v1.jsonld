@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/cy65w_v1",
+  "identifier": "10.37044/osf.io/cy65w_v1",
+  "title": "Increasing FAIRness in agrosystem sciences and plant phenomics",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-12-19T00:00:00+00:00",
+  "pdfSha256": "759fa2391a840778d647f485615f4ba7cf56c3c19cf42e8de03a4720f6cc0f3d",
+  "source": "https://github.com/arendd/biohackgermany23plant",
+  "event": "BH23DE"
+}

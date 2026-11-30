@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/79kje",
+  "identifier": "10.37044/osf.io/79kje",
+  "title": "An evaluation of EDAM coverage in the Tools Ecosystem and prototype integration of Galaxy and WorkflowHub systems",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-02-16T00:00:00+00:00",
+  "pdfSha256": "3554de328889b4f12177b242a00cf2659ef955082a44764e320f8a71eb2a547e",
+  "source": "https://github.com/bio-tools/biohackathon2022",
+  "event": "BH22EU"
+}

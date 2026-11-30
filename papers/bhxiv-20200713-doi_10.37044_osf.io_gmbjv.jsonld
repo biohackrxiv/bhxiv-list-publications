@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gmbjv",
+  "identifier": "10.37044/osf.io/gmbjv",
+  "title": "Disease and pathway maps for Rare Diseases",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-07-13T00:00:00+00:00",
+  "pdfSha256": "dc3032d39db6cfb99b2b65aef9a4a9d302d9c143204d1f8fbd96460a50799b8e",
+  "event": "BH19EU"
+}

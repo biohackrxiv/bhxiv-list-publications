@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gzfa8",
+  "identifier": "10.37044/osf.io/gzfa8",
+  "title": "Linking PubDictionaries with UniBioDicts to support Community Curation",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-12-25T00:00:00+00:00",
+  "pdfSha256": "6d25e748c778b72e983df7244e4f649fa7dafd722b44a07b165bbbdac9820938",
+  "event": "BH20EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ybnx9",
+  "identifier": "10.37044/osf.io/ybnx9",
+  "title": "NBS Hack Week: Pilot study on ARRIVE guidelines E10 compliance",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-05-25T00:00:00+00:00",
+  "pdfSha256": "15a3a805c19d77e9d2ddb718eb04d2d2ee545402430a3e92113e4108bd5acf1a",
+  "source": "https://github.com/jufernandy/ARRIVE-compliance",
+  "event": "NBSHW21"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/mq54k",
+  "identifier": "10.37044/osf.io/mq54k",
+  "title": "BioHackJP 2023 Report R4: integration of glyco data with chemo-, geno-, lipid-omics and pathway data",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-04T00:00:00+00:00",
+  "pdfSha256": "d99e0ee359ec1b6cd4bf15ed317433131fc0b9ea4e10fc197c0e393ef759e693",
+  "source": "https://github.com/biohackathon-japan/bh23-glyco",
+  "event": "BH23JP"
+}

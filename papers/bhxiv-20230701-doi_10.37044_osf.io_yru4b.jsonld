@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/yru4b",
+  "identifier": "10.37044/osf.io/yru4b",
+  "title": "Evaluating Oxigraph Server as a triple store for small and medium-sized datasets",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-01T00:00:00+00:00",
+  "pdfSha256": "4904bd8af46429fa6503a1ea45f86e298d9b26314b2a30768f76a189836fd0a3",
+  "source": "https://github.com/biohackathon-japan/bh23-oxigraph",
+  "event": "BH23JP"
+}

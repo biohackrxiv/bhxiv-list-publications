@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/m7xr6_v1",
+  "identifier": "10.37044/osf.io/m7xr6_v1",
+  "title": "Report: Workshop on connecting Knowledge Graphs with BioChatter",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-03-11T00:00:00+00:00",
+  "pdfSha256": "9c8524fcb0ec4f8da858ad132d60f78146b784d8fc504a30b8e86f2b542fd740",
+  "event": "BHLLM24"
+}

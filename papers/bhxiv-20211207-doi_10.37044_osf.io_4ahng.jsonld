@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/4ahng",
+  "identifier": "10.37044/osf.io/4ahng",
+  "title": "Network analysis of specimen co-collection",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-12-07T00:00:00+00:00",
+  "pdfSha256": "8f1288200caaeadd613314c072a32d73bcfeb932465fff0bb650fc493580f971",
+  "source": "https://github.com/elixir-biohackathon-project-12/network-analysis",
+  "event": "BH21EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xvrcm",
+  "identifier": "10.37044/osf.io/xvrcm",
+  "title": "Revisiting SRAmetadb.sqlite",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-08-31T00:00:00+00:00",
+  "pdfSha256": "5c91aa2777c9c46c91a60b1c50e732cc62d5fe5c73649a2e913cc321550d889c",
+  "source": "https://github.com/biohackathon-japan/bh24-revisiting-srametadb.sqlite",
+  "event": "BH24JP"
+}

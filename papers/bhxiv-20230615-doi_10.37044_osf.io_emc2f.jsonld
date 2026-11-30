@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/emc2f",
+  "identifier": "10.37044/osf.io/emc2f",
+  "title": "BioHackEU22 Report for Project 31: The What & How in data management: Improving connectivity between RDMkit and FAIR Cookbook",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-06-15T00:00:00+00:00",
+  "pdfSha256": "13e0c9737e8159ce4f36106067d8a27c6d0efb4ffa0f62c2170f86954800f2aa",
+  "source": "https://github.com/daniwelter/BH22-proj31",
+  "event": "BH22EU"
+}

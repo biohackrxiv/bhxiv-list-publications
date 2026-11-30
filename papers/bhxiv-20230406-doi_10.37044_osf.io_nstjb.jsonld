@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/nstjb",
+  "identifier": "10.37044/osf.io/nstjb",
+  "title": "Operator dashboard for controlling the NeIC Sensitive Data Archive",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-04-06T00:00:00+00:00",
+  "pdfSha256": "29ec2b40764bdf202941a4a0c2cb522685b108b0be35401b448bb84d043ebd0d",
+  "source": "https://github.com/neicnordic/sda-dashboard",
+  "event": "BH22EU"
+}

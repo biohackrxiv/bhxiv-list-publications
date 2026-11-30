@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/fyj7z",
+  "identifier": "10.37044/osf.io/fyj7z",
+  "title": "DBCLS BioHackathon 2024 Report for Project: Human Glycome Atlas",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-08-31T00:00:00+00:00",
+  "pdfSha256": "95bf5cfd94ae694e33b9b3a163a358ed3f24bada9199d00f0a8bb80d3072fc05",
+  "source": "https://github.com/biohackathon-japan/bh24-human-glycome-atlas",
+  "event": "BH24JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xhkc3_v1",
+  "identifier": "10.37044/osf.io/xhkc3_v1",
+  "title": "Decoding Complex Genotype-Phenotype Interactions by Discretizing the Genome",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-12-17T00:00:00+00:00",
+  "pdfSha256": "db1babd145248f46787ff64ab20158570ca4ea18288810b6421355dd9468d3e8",
+  "source": "https://github.com/collaborativebioinformatics/HaploblocksBH25_manuscript",
+  "event": "BioHackEU25"
+}

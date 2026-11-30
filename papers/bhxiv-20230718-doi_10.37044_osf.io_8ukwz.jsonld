@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8ukwz",
+  "identifier": "10.37044/osf.io/8ukwz",
+  "title": "Redesign of the validation framework in LinkML",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-18T00:00:00+00:00",
+  "pdfSha256": "42a20ec0b32a790a13146fd158bbcfe2bee2f1763553f8eb95fb83e9776adf66",
+  "source": "https://github.com/biohackathon-japan/bh23-linkml-validator-redesign",
+  "event": "BH23JP"
+}

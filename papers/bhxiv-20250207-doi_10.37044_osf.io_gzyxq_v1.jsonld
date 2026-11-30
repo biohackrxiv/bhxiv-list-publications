@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gzyxq_v1",
+  "identifier": "10.37044/osf.io/gzyxq_v1",
+  "title": "BioHackGermany24 report: User-friendly ISA-based metadata annotation of life science experiments with ISA Wizard",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-02-07T00:00:00+00:00",
+  "pdfSha256": "8b82ec2968e3520a07de77b10f3d795bf448a6e1d67f813ee12bf25b83c0eda9",
+  "source": "https://github.com/sebeier/bhg24_isa_wizard",
+  "event": "BH24DE"
+}

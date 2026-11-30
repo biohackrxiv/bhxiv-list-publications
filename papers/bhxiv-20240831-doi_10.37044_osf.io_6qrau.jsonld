@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/6qrau",
+  "identifier": "10.37044/osf.io/6qrau",
+  "title": "DBCLS BioHackathon 2024 report: Everything about workflow and container",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-08-31T00:00:00+00:00",
+  "pdfSha256": "009024ee83acd2d228be821c75ec9e1d969de113c7500c9ea85421cdf9100d2a",
+  "source": "https://github.com/biohackathon-japan/bh24-everything-about-workflow-and-container",
+  "event": "BH24JP"
+}

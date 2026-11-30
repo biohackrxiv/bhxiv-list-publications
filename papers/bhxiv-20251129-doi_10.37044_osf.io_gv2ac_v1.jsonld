@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/gv2ac_v1",
+  "identifier": "10.37044/osf.io/gv2ac_v1",
+  "title": "Mining the potential of knowledge graphs for metadata on training",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-11-29T00:00:00+00:00",
+  "pdfSha256": "712b4ed5344711fabca0d583f20e3ddc0ca4032c11edfb3f5c3630652ad7b37b",
+  "source": "https://github.com/elixir-europe-training/ELIXIR-TrP-KG-training-metadata",
+  "event": "BioHackEU25"
+}

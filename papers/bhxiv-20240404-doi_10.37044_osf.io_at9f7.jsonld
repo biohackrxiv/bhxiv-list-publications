@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/at9f7",
+  "identifier": "10.37044/osf.io/at9f7",
+  "title": "Secure data-out API - enabling encrypted htsget transactions",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-04T00:00:00+00:00",
+  "pdfSha256": "280ca6545adbad5de18643c55e4b2bb448c0b55f834f583e18213d531d6aeaa9",
+  "event": "BH23EU"
+}

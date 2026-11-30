@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/cd9s6_v1",
+  "identifier": "10.37044/osf.io/cd9s6_v1",
+  "title": "Maintaining and refining the Tidyomics ecosystem: enhancing core packages and interoperability for EuroBioc2026",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-07-08T00:00:00+00:00",
+  "pdfSha256": "8690275f64bce69609ef863cd2039967cf716c682a4b54dc1857eb56c5a3b414",
+  "source": "https://github.com/tidyomics/tidyomicsHackathonTurku2026",
+  "event": "EuroBioc2026"
+}

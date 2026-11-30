@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/t94g8",
+  "identifier": "10.37044/osf.io/t94g8",
+  "title": "Building Towards a Machine-Actionable Software Management Plan: A BioHackathon Europe 2023 Report",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-03-19T00:00:00+00:00",
+  "pdfSha256": "7596bfcab418d26a1190c8356fe9d19c455d44deeeab6928da38aba4c0292082",
+  "source": "https://github.com/ds-wizard/bh2023-report",
+  "event": "BH23EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7egfm_v1",
+  "identifier": "10.37044/osf.io/7egfm_v1",
+  "title": "DBCLS BioHackathon 2026 report: QPX: Pathway analysis environment for non-model organisms",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-19T00:00:00+00:00",
+  "pdfSha256": "c3c3077c3aea86212bec5aedb87c4aa48cd4483e3b74037c9bf8ce96c7f0e210",
+  "source": "https://github.com/biohackathon-japan/BH26-QPX",
+  "event": "BH26JP"
+}

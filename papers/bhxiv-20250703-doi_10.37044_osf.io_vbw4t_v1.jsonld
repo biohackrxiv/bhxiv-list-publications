@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/vbw4t_v1",
+  "identifier": "10.37044/osf.io/vbw4t_v1",
+  "title": "AI for Computational Biology: Highlights from the first BioAI Hackathon at University of Warsaw",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-07-03T00:00:00+00:00",
+  "pdfSha256": "6027346400b28dae06c9c7a3cbfd2db36111b69679ec14998ed0f294a56ac6ca",
+  "source": "https://github.com/collaborativebioinformatics/BioAI_manuscript",
+  "event": "BIOAI25"
+}

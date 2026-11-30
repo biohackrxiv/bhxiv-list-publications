@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/p9u42_v1",
+  "identifier": "10.37044/osf.io/p9u42_v1",
+  "title": "BioHackEU24 report: ORCID and ROR identifiers in BioHackrXiv reports",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-03-06T00:00:00+00:00",
+  "pdfSha256": "94a1db20ac6f83c89f1efd95706aede81b0a2de0b9a272be30b769f17872ec2f",
+  "source": "https://github.com/biohackrxiv/bhxiv-metadata/tree/main/doc/elixir_biohackathon2024",
+  "event": "BH24EU"
+}

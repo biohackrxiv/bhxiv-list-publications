@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/w8dsz",
+  "identifier": "10.37044/osf.io/w8dsz",
+  "title": "Enhancing the image analysis community in Galaxy",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-08T00:00:00+00:00",
+  "pdfSha256": "2e720987e75cc8f1a4be26cfd2502d699c3de7dff267a76500887486419ac1b4",
+  "source": "https://github.com/beatrizserrano/bh2023-preprint",
+  "event": "BH23EU"
+}

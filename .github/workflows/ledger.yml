@@ -71,7 +71,10 @@ jobs:
             exit 1
           fi
           records=$(printf '%s\n' $files | wc -l)
-          accepted=$(printf '%s\n' $files | xargs jq -s '[.[] | select(.event == "accepted")] | length')
+          # `ledgerEvent' is the state; `event' is the BioHackathon.  Records written
+          # before that split say `event' for the state, so accept either.
+          accepted=$(printf '%s\n' $files | \
+            xargs jq -s '[.[] | select((.ledgerEvent // .event) == "accepted")] | length')
           indexed=$(jq '[.hasPart[]] | length' index.json)
           echo "records: $records  accepted: $accepted  indexed: $indexed"
           if [ "$accepted" != "$indexed" ]; then

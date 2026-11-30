@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/hm9fn_v1",
+  "identifier": "10.37044/osf.io/hm9fn_v1",
+  "title": "DBCLS BioHackathon 2026 report: An interactive, harmonised BioSample metadata resource for biological sample discovery",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-10-10T00:00:00+00:00",
+  "pdfSha256": "c7fce19660350a9b7cf494bd9110fccd47378ae47c019fdefb087ebe0fe09ccf",
+  "source": "https://github.com/biohackathon-japan/BH26-biosample-curation",
+  "event": "BH26JP"
+}

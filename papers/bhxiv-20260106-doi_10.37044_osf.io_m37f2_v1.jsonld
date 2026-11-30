@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/m37f2_v1",
+  "identifier": "10.37044/osf.io/m37f2_v1",
+  "title": "QPX: Pathway analysis environment",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-01-06T00:00:00+00:00",
+  "pdfSha256": "1193a121784eaf51d02601c76c5cf1246721f1eac8505c860693322e7203d690",
+  "source": "https://github.com/bonohu/BH25",
+  "event": "BH25JP"
+}

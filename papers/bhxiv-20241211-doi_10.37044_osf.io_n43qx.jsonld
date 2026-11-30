@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/n43qx",
+  "identifier": "10.37044/osf.io/n43qx",
+  "title": "Exploring Bioinformatics in the Wild: Insights from Real LLM Conversations",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-11T00:00:00+00:00",
+  "pdfSha256": "74cff71d6f462aed3ba5cccb0ad0ea9a76fdd9a422f9e8bc5b84a45ef1ea9474",
+  "source": "https://github.com/biohackathon-japan/bh24-characterize-biology-use-of-llms",
+  "event": "BH24JP"
+}

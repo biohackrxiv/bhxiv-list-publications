@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/2hbqf_v1",
+  "identifier": "10.37044/osf.io/2hbqf_v1",
+  "title": "Variant annotation in RDF for clinical trials matching",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-08-09T00:00:00+00:00",
+  "pdfSha256": "38bbd5cc2a32cb2399b05f4718e91ac535f33058a158b499f7c07142c94787ca",
+  "source": "https://github.com/NuriaQueralt/BH25-variant-annotation-rdf",
+  "event": "BH25JP"
+}

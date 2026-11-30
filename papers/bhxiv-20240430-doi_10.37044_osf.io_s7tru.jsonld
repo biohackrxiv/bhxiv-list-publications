@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/s7tru",
+  "identifier": "10.37044/osf.io/s7tru",
+  "title": "How to improve the annotation of Galaxy resources? Outcomes of an online hackathon for improving the annotation of Galaxy resources for microbial data resources",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-30T00:00:00+00:00",
+  "pdfSha256": "b0d38c27f5c98b1322961df131db46c6f47baf772bebabbcc7ffd71e4ec5052b",
+  "source": "https://github.com/galaxyproject/galaxy_tool_metadata_extractor/tree/main/docs/publications/microgalaxy_annotation_hackathon",
+  "event": "BH23EU"
+}

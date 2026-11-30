@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/mwk9f",
+  "identifier": "10.37044/osf.io/mwk9f",
+  "title": "Streamlining data brokering from Research Data Management platforms to ELIXIR Repositories",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-02-23T00:00:00+00:00",
+  "pdfSha256": "1e5098de8d9e7c19213a081b45fc64afaf607ea9cdb1805ee070682cdf181b62",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2022/tree/main/27",
+  "event": "BH22EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/mhsqp",
+  "identifier": "10.37044/osf.io/mhsqp",
+  "title": "BioHackEU23 report: Extending interoperability of experimental data using modular queries across biomedical resources",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-12-02T00:00:00+00:00",
+  "pdfSha256": "452d8b98e74e5e387fb5826ff28ed6a9daf2a8af5259335c468aceb7c576a734",
+  "source": "https://github.com/BioDataFuse/biohackarvix-2023",
+  "event": "BH23EU"
+}

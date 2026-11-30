@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7whtf",
+  "identifier": "10.37044/osf.io/7whtf",
+  "title": "Publishing FAIR datasets from Bioimaging repositories",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-09T00:00:00+00:00",
+  "pdfSha256": "78c54a1d5168cc70e99a2ef9e47bb2fcb14df88223d906cf3452895c19951a1c",
+  "event": "SWAT4HCLS24"
+}

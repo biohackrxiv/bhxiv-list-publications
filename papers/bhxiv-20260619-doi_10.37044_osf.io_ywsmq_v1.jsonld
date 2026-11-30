@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ywsmq_v1",
+  "identifier": "10.37044/osf.io/ywsmq_v1",
+  "title": "BiocExecute: Make package functions or workflows executable from the command line",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-06-19T00:00:00+00:00",
+  "pdfSha256": "92bf9c0d52c78eff37876d9d9a308b1a72f2d568a80f11d4106226b0d477ec23",
+  "source": "https://github.com/rioualen/EuroBioC26_hackathon_report",
+  "event": "EuroBioc2026"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/3b9gp",
+  "identifier": "10.37044/osf.io/3b9gp",
+  "title": "Enabling profile updates through the Data Discovery Engine (DDE)",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-04-04T00:00:00+00:00",
+  "pdfSha256": "9e44e9c9188079d5fd32110b2c53888caca2dee438a990b0dbd53c20032761aa",
+  "source": "https://github.com/gtsueng/biohackathon_project5_report",
+  "event": "BH22EU"
+}

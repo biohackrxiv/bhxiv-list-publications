@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/c5wtr",
+  "identifier": "10.37044/osf.io/c5wtr",
+  "title": "Validating Subtype Specific Oncology Drug Predictions",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-01-02T00:00:00+00:00",
+  "pdfSha256": "b9ee967e8de09000cc32ba3f63f5e23241695be9fee8d557d007d568c7d6778d",
+  "source": "https://github.com/collaborativebioinformatics/Disease_Subtyping_2022",
+  "event": "BH22EU"
+}

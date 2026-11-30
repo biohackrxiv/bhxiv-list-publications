@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8km9j",
+  "identifier": "10.37044/osf.io/8km9j",
+  "title": "Improving Bioschemas creation and community adoption through process improvements, tool development, and advancing compliance to FAIR standards",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-02-08T00:00:00+00:00",
+  "pdfSha256": "3068b58976bebcabb4b5c9cf8b1a459f1c28221bddc76e7302d75b01d7c14147",
+  "source": "https://github.com/BioSchemas/biohackathon2023-p23-report",
+  "event": "BH23EU"
+}

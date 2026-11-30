@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xvrud_v1",
+  "identifier": "10.37044/osf.io/xvrud_v1",
+  "title": "BioHackEU25 report: Scop3PTM Next - Interactive visualization of PTM data across sequence, structure and interactions",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-11-26T00:00:00+00:00",
+  "pdfSha256": "050b027081702110c7f49414f0225698104076ae9d03d81475268c85c6d9094c",
+  "source": "https://github.com/Bio2Byte/biohackathon-eu-2025-group-22",
+  "event": "BioHackEU25"
+}

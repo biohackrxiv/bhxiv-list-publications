@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/acxky_v1",
+  "identifier": "10.37044/osf.io/acxky_v1",
+  "title": "Eurobioc2026 BiocContainer Report",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-06-15T00:00:00+00:00",
+  "pdfSha256": "beddce9a41e49cdc91a713ab200be166a27c1648c03be04a600cba6bf001b06f",
+  "source": "https://github.com/machlabd/SimpleBiocContainer_Biohackrxiv",
+  "event": "EuroBioc2026"
+}

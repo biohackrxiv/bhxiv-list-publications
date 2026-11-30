@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/wr93q",
+  "identifier": "10.37044/osf.io/wr93q",
+  "title": "Ontologies for single-cell experiments",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-08-29T00:00:00+00:00",
+  "pdfSha256": "d494b10aae633c28d42b06624ce6c1a1ccf7fe05197ed325fec2b8cedc9d7370",
+  "source": "https://github.com/elixir-europe/biohackathon-projects-2023/tree/main/30",
+  "event": "BH23EU"
+}

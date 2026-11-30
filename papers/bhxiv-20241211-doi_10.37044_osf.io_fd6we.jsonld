@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/fd6we",
+  "identifier": "10.37044/osf.io/fd6we",
+  "title": "BioHack24 report: Toward improving mechanisms for extracting RDF shapes from large inputs",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-11T00:00:00+00:00",
+  "pdfSha256": "cf094ccc16a94565ebb584151aafe54a98d64694ab9f31608a4ac5d406c3be0c",
+  "source": "https://github.com/biohackathon-japan/bh24-getting-shapes-from-large-rdf-inputs",
+  "event": "BH24JP"
+}

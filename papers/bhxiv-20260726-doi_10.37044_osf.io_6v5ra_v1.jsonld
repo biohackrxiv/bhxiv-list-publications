@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/6v5ra_v1",
+  "identifier": "10.37044/osf.io/6v5ra_v1",
+  "title": "Measure before you rewrite: ablation-driven redesign of LLM-facing RDF schema documentation in TogoMCP",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-07-26T00:00:00+00:00",
+  "pdfSha256": "34d307b259ab7dfa561efd60147f9a89ab85e6914e4876ea3ebd33010d6c5c8b",
+  "source": "https://github.com/arkinjo/mie-redesign",
+  "event": "BH25JP"
+}

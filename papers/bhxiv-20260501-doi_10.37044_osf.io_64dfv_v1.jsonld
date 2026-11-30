@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/64dfv_v1",
+  "identifier": "10.37044/osf.io/64dfv_v1",
+  "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-05-01T00:00:00+00:00",
+  "pdfSha256": "6704966673e7c4f2271720f6c9addce1c0ba4b1baff9833594b084f2e9a7923d",
+  "source": "https://github.com/TGX-UM/INTOXICOM_Workshop_2",
+  "event": "INTOXICOM"
+}

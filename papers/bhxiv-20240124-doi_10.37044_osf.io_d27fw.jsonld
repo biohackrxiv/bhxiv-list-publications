@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/d27fw",
+  "identifier": "10.37044/osf.io/d27fw",
+  "title": "BioHackJP 2023 Report R1:Improving phenotype ontology interoperability",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-24T00:00:00+00:00",
+  "pdfSha256": "e0796ce2f613b5b34697f26e300a9e8cf51ef96523280a93e97c9bdf33026b77",
+  "source": "https://github.com/biohackathon-japan/bh23-phenotype-ontologies",
+  "event": "BH23JP"
+}

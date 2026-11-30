@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/rq2da",
+  "identifier": "10.37044/osf.io/rq2da",
+  "title": "Benchmarks for Bioinformatics Workflow Bake Offs",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-03T00:00:00+00:00",
+  "pdfSha256": "231a8a5f34c30d08abc7b93750d10d04e3c6c340892379ae0c3f4399ab35feea",
+  "source": "https://github.com/Workflomics/biohackathon_2023",
+  "event": "BH23EU"
+}

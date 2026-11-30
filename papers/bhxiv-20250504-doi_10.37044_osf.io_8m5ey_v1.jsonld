@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/8m5ey_v1",
+  "identifier": "10.37044/osf.io/8m5ey_v1",
+  "title": "Enhancing bio.tools by Semantic Literature Mining",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-05-04T00:00:00+00:00",
+  "pdfSha256": "fb916f60bd25f6d39ccef5a414d6f0b15efff8160ebca1d0055f79c7bcb435fb",
+  "source": "https://github.com/bio-tools/biohackathon2024-paper",
+  "event": "BH24EU"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/9ej32_v1",
+  "identifier": "10.37044/osf.io/9ej32_v1",
+  "title": "Bioconductor Spatial Data and Image Analysis Hackathon",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-06-14T00:00:00+00:00",
+  "pdfSha256": "c90d8e2d360e873661e2f7845a00211b6f246baa8d90528e179885ab9c6dd62e",
+  "source": "https://github.com/BiocCodingCollaborations/VeniceHackathon2026",
+  "event": "VeniceHackathon2026"
+}

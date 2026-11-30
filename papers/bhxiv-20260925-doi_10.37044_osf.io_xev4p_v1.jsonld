@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/xev4p_v1",
+  "identifier": "10.37044/osf.io/xev4p_v1",
+  "title": "DBCLS BioHackathon 2026 report: A knowledge base for the Marchantia genome database MarpolBase",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-25T00:00:00+00:00",
+  "pdfSha256": "d5eb28009f523d763548c3957ae4e0124d0848c49136c1b5b61481e383f90a42",
+  "source": "https://github.com/biohackathon-japan/BH26-marpolbase-ddbj",
+  "event": "BH26JP"
+}

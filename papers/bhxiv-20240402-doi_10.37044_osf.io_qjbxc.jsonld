@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/qjbxc",
+  "identifier": "10.37044/osf.io/qjbxc",
+  "title": "How to increase the findability, visibility, and impact of Galaxy tools for your scientific community",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-04-02T00:00:00+00:00",
+  "pdfSha256": "c326ee36018c983173c67f642b0a2c3c5293ed1cfb528012e575f2bc020fa9d4",
+  "source": "https://github.com/galaxyproject/galaxy_tool_metadata_extractor",
+  "event": "BH23EU"
+}

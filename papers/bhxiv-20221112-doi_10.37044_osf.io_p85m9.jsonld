@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/p85m9",
+  "identifier": "10.37044/osf.io/p85m9",
+  "title": "CWLD: Mapping colloquial wet lab language to ontologies",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-11-12T00:00:00+00:00",
+  "pdfSha256": "4e1facf9c53bf1046b82325d485ca0b0f8a4654e14f662bf6edda5d6e92fe0c8",
+  "source": "https://github.com/DavidCMarkham/bhxiv-cwld",
+  "event": "BH22EU"
+}

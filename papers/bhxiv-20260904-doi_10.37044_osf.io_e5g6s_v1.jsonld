@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/e5g6s_v1",
+  "identifier": "10.37044/osf.io/e5g6s_v1",
+  "title": "AI-Assisted Variant Review Across Asia: Country-Level Expert Panels, Regional Collaboration, and Global Knowledge Sharing",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-09-04T00:00:00+00:00",
+  "pdfSha256": "83c07ac0a7b74f23bc8b9f50bee84f22554893fe47b8b6c57c047b4c1e7eec13",
+  "source": "https://github.com/PubCaseFinder/medhackasia2026-pan-asian-variant-review-network",
+  "event": "MHA26"
+}

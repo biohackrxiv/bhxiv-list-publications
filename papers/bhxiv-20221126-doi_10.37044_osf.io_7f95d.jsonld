@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/7f95d",
+  "identifier": "10.37044/osf.io/7f95d",
+  "title": "An ETL pipeline to construct the Intrinsically Disordered Proteins Knowledge Graph (IDP-KG) using Bioschemas JSON-LD data dumps",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-11-26T00:00:00+00:00",
+  "pdfSha256": "a29afaa2775c0577a42dcde0a8d907aa63d48d9ca1b53ad216626fc6dd239fdb",
+  "source": "https://github.com/ammar257ammar/biohackathon2022-bioschemas-consumer",
+  "event": "BH22EU"
+}

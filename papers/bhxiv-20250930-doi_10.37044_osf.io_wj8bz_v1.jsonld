@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/wj8bz_v1",
+  "identifier": "10.37044/osf.io/wj8bz_v1",
+  "title": "Translating and Formalizing the MIRAGE Guidelines to a Prototype MIRAGE Ontology and DCAT3 Extension Vocabulary for Glycomics Data Management",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-09-30T00:00:00+00:00",
+  "pdfSha256": "163c385289b04ec1ca09d0596d626532a27602df8f40472c2396f75ee97d9569",
+  "source": "https://github.com/biohackathon-japan/BH25-Glyco-MIRAGE-Ontology",
+  "event": "BH25JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/4sgdq_v1",
+  "identifier": "10.37044/osf.io/4sgdq_v1",
+  "title": "An assessment of Croissant ML metadata descriptors for AI-ready datasets",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-04-02T00:00:00+00:00",
+  "pdfSha256": "f09ee70467c7022fe7526e3c92575f2a3eb1e996da7e20b8aeb43f7964300945",
+  "source": "https://github.com/zbmed-semtec/bheu24-cm4mlds",
+  "event": "BH24EU"
+}

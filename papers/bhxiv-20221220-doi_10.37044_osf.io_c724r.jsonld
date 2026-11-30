@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/c724r",
+  "identifier": "10.37044/osf.io/c724r",
+  "title": "BioHackEU22 Project 22: Plant data exchange and standard interoperability",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-12-20T00:00:00+00:00",
+  "pdfSha256": "a547dc7271acb3865cca00ddfa875825b67708f2a019aaa05a6dfee414a0d47f",
+  "source": "https://github.com/sebeier/22_plant_data_exchange",
+  "event": "BH22EU"
+}

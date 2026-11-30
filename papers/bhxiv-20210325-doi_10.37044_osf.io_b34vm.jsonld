@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/b34vm",
+  "identifier": "10.37044/osf.io/b34vm",
+  "title": "SB4ER: an ELIXIR Service Bundle for Epidemic Response",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2021-03-25T00:00:00+00:00",
+  "pdfSha256": "b8fca15dc50d78cd7d44dd5d07be784f85943756760dd79546960b531a206d87",
+  "event": "BH20EU"
+}

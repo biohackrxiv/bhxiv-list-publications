@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/hw2fj_v1",
+  "identifier": "10.37044/osf.io/hw2fj_v1",
+  "title": "Enhancement of the Interoperability of Trait Data on Genetic Resources between Japan and France",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-12-23T00:00:00+00:00",
+  "pdfSha256": "fe3f464d47a57655c0b345d5e4ba7be64cecaac40a0920b7ef8dbb711c43de6d",
+  "source": "https://github.com/biohackathon-japan/bh23-plant",
+  "event": "BH23JP"
+}

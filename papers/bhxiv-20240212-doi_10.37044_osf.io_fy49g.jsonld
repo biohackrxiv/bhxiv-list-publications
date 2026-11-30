@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/fy49g",
+  "identifier": "10.37044/osf.io/fy49g",
+  "title": "Genome Annotation and Other Post-Assembly Workflows for the Tree of Life",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-02-12T00:00:00+00:00",
+  "pdfSha256": "de3a665e5bd71bd0a7b139e877536675be73db01a793d712f7f1a76aceaa8341",
+  "source": "https://github.com/tbrown91/biohackathon-projects-2023",
+  "event": "BH23EU"
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/b4zkp",
+  "identifier": "10.37044/osf.io/b4zkp",
+  "title": "Global analysis of human SARS-CoV-2 infection and host-virus interaction",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2020-05-14T00:00:00+00:00",
+  "pdfSha256": "47ab7c07c235db7f7d20f43458c7cc382554de337f020ae49e81fa41d60b66d3",
+  "event": "C19BH20"
+}

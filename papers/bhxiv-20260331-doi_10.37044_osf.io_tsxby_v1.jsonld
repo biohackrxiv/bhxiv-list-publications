@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/tsxby_v1",
+  "identifier": "10.37044/osf.io/tsxby_v1",
+  "title": "Evolving FAIR Image Analysis in Galaxy for Cross-domain and AI-ready Applications",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-03-31T00:00:00+00:00",
+  "pdfSha256": "37f6ea0bf05c2edddbfa0401515dee7600a1ed973df5465bb30461efa014b3e6",
+  "source": "https://github.com/FAIR-imaging/bh2025-preprint",
+  "event": "BioHackEU25"
+}

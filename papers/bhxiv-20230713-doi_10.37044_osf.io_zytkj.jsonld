@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/zytkj",
+  "identifier": "10.37044/osf.io/zytkj",
+  "title": "Machine learning of transcriptome data treated with DNA base editor",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2023-07-13T00:00:00+00:00",
+  "pdfSha256": "7189770f66932e8b79c032967e76149a55870a9b4666d8af6899ca43fc830efc",
+  "source": "https://github.com/biohackathon-japan/bh23-BE-MachineLearning",
+  "event": "BH23JP"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/ptmg5_v1",
+  "identifier": "10.37044/osf.io/ptmg5_v1",
+  "title": "BioHackEU24 report: Expanding FAIR database integration through elucidation and transformation of underlying graph schemas",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-05-17T00:00:00+00:00",
+  "pdfSha256": "416555b181f7e6a0e7a401fcdcf62d9fc5f9619657cb34134eeef10123e4e9ac",
+  "source": "https://github.com/BioDataFuse/biohackarvix-2024",
+  "event": "BH24EU"
+}

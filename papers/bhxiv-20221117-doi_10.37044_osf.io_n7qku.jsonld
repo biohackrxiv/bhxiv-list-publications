@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/n7qku",
+  "identifier": "10.37044/osf.io/n7qku",
+  "title": "Enhancement and Reusage of Biomedical Knowledge Graph Subsets",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2022-11-17T00:00:00+00:00",
+  "pdfSha256": "ce1239b25af69b3a87402638a7678d6664cef266958293322d06b521538f72ed",
+  "source": "https://github.com/kg-subsetting/preprint-biohackrxiv-2022",
+  "event": "BH22EU"
+}

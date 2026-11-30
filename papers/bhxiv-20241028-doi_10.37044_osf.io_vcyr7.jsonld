@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/vcyr7",
+  "identifier": "10.37044/osf.io/vcyr7",
+  "title": "Unveiling ecological dynamics through simulation and visualization of biodiversity data cubes",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-10-28T00:00:00+00:00",
+  "pdfSha256": "1063fe16b7e01898b5dc334bb8aa1e2546dc75b21a5fc0416e1c1a0ea6a86f2f",
+  "source": "https://github.com/wlangera/gcube-bcubed-hack",
+  "event": "BCUBED24"
+}

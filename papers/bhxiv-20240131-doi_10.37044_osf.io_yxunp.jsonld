@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/yxunp",
+  "identifier": "10.37044/osf.io/yxunp",
+  "title": "Bioschemas Resource Index for Chem and Plants",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-01-31T00:00:00+00:00",
+  "pdfSha256": "d21361af1885a9e43eed0fee593cbe7d43ea3ec2f2a81de20707e1f1313caf76",
+  "source": "https://github.com/arendd/biohackathon-projects-2023",
+  "event": "BH23EU"
+}

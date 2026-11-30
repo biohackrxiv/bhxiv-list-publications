@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/b4j7y",
+  "identifier": "10.37044/osf.io/b4j7y",
+  "title": "BioHack24 report: Using discovered RDF schemes: a compilation of potential use cases for shapes reusage",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2024-12-11T00:00:00+00:00",
+  "pdfSha256": "0f525ff6aa5bbce5f47b3929539d58d02dcf451e30c7c639595f709b2118367f",
+  "source": "https://github.com/biohackathon-japan/bh24-using-discovered-schema",
+  "event": "BH24JP"
+}

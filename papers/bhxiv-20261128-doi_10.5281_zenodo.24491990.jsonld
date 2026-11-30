@@ -1,0 +1,15 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.5281/zenodo.24491990",
+  "identifier": "10.5281/zenodo.24491990",
+  "title": "BioHackrXiv template this is an example of a (too) long title mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla c wjfc wjknwjek nwjkwen jk",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-11-28T10:59:16+00:00",
+  "pdfSha256": "8281806a4b6ce569f699c5933a2e61b6e3b859c42872c231e8898bda208bb789",
+  "source": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+  "event": "BH26JP",
+  "isVersionOf": "https://doi.org/10.5281/zenodo.24466632"
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.37044/osf.io/dsgnw_v1",
+  "identifier": "10.37044/osf.io/dsgnw_v1",
+  "title": "BioHackEU24 report: Integrating Bioconductor packages with the ELIXIR Research Software Ecosystem using EDAM",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2025-04-08T00:00:00+00:00",
+  "pdfSha256": "a8ebbbae35b03027ac29dd111e7afeb55887aff1486f0fc618e4f791138b6922",
+  "source": "https://github.com/mblue9/BioHackEU24_preprint",
+  "event": "BH24EU"
+}

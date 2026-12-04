@@ -1,0 +1,17 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.5281/zenodo.24822600",
+  "identifier": "10.5281/zenodo.24822600",
+  "title": "BioHackrXiv template this is an example of a (too) long title mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla mpla c wjfc wjknwjek nwjkwen jk",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "withdrawn",
+  "dateAccepted": "2026-12-04T15:06:53+00:00",
+  "pdfSha256": "d6f88c8bd9a738d042761613ced1a7eefeabda1a677972731801bae89c149ba2",
+  "source": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+  "event": "Fukuoka2019",
+  "isVersionOf": "https://doi.org/10.5281/zenodo.24822599",
+  "dateWithdrawn": "2026-12-04T15:08:42+00:00",
+  "description": "the decision was changed to rejected on 2026-12-04T15:08:42+00:00"
+}

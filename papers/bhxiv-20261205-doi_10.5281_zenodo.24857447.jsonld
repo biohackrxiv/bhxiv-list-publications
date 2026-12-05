@@ -1,0 +1,15 @@
+{
+  "@context": "https://biohackrxiv.org/ns/ledger-context.jsonld",
+  "@type": "schema:ScholarlyArticle",
+  "@id": "https://doi.org/10.5281/zenodo.24857447",
+  "identifier": "10.5281/zenodo.24857447",
+  "title": "The 2026 Baylor College of Medicine Structural Variant Hackathon",
+  "type": "Text",
+  "publisher": "BioHackrXiv",
+  "ledgerEvent": "accepted",
+  "dateAccepted": "2026-12-05T10:58:35+00:00",
+  "pdfSha256": "833ae2db5d970eb3daa3561137412465394b69573a12dc4f96b67de6bfaffe90",
+  "source": "https://github.com/collaborativebioinformatics/SV-hackathon-2026-paper",
+  "event": "BCM_SV_8",
+  "isVersionOf": "https://doi.org/10.5281/zenodo.24857446"
+}

@@ -6,10 +6,12 @@
   "title": "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
   "type": "Text",
   "publisher": "BioHackrXiv",
-  "ledgerEvent": "accepted",
+  "ledgerEvent": "withdrawn",
   "dateAccepted": "2026-12-08T19:19:12+00:00",
   "pdfSha256": "ab1c1241f0277a572600b289ad0730481f89fa6c682a559d756702e0d6418950",
   "source": "https://github.com/pathway-lod/developing-open-standards",
   "event": "BH26EU",
-  "isVersionOf": "https://doi.org/10.5281/zenodo.24980967"
+  "isVersionOf": "https://doi.org/10.5281/zenodo.24980967",
+  "dateWithdrawn": "2026-12-08T19:21:09+00:00",
+  "description": "the decision was changed to rejected on 2026-12-08T19:21:08+00:00"
 }

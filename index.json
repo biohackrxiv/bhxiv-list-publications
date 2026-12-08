@@ -34,7 +34,7 @@
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "name": "BioHackrXiv accepted preprints",
   "description": "Every version of every paper this venue has accepted. Descriptive metadata is not copied here: resolve the DOI for authors, abstract, licence and files.",
-  "dateModified": "2026-12-05T10:58:35+00:00",
+  "dateModified": "2026-12-08T19:19:12+00:00",
   "hasPart": [
     {
       "@type": "ScholarlyArticle",
@@ -1193,6 +1193,14 @@
       "title": "The 2026 Baylor College of Medicine Structural Variant Hackathon",
       "dateAccepted": "2026-12-05T10:58:35+00:00",
       "isVersionOf": "https://doi.org/10.5281/zenodo.24857446"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.5281/zenodo.24980968",
+      "identifier": "10.5281/zenodo.24980968",
+      "title": "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+      "dateAccepted": "2026-12-08T19:19:12+00:00",
+      "isVersionOf": "https://doi.org/10.5281/zenodo.24980967"
     }
   ]
 }
